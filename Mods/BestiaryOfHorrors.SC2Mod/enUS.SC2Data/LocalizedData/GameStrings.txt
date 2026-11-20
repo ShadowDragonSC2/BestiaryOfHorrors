@@ -60,3 +60,11 @@ Unit/Name/StormElemental_Blast@AttackMissile=Снаряд
 UnitKillRank/Vassel=Охотник на чудовищ
 Weapon/Name/Gargantua_Weapon=Удар лапой
 Weapon/Name/Vassel_Weapon=Винтовка
+Location/Name/Brontar=Бронтар
+Location/Name/Nelona3=Нелона 3
+Location/Name/Kaldera=Кальдера
+Location/Name/Verdona=Вердона
+Location/Name/Silan3=Силан 3
+Location/Description/Verdona=Один из многочисленных колониальных миров терранов, занимающийся селько-хозяйственной промышленностью. 
+Location/Description/Nelona3=ледяная планета с плотной токсичной атмосферой и повышенным радиационным фоном. Поверхность покрыта снежными бурями, температура опускается до -70°C. Некогда здесь располагался закрытый научный комплекс Доминиона, занимавшийся исследованиями в области псионики и гибридизации. После падения Амуна комплекс был заброшен, но автоматические системы всё ещё работают 
+Location/Description/Kalderaкурортноая планета райского типа со значительным водным покрытием. 
