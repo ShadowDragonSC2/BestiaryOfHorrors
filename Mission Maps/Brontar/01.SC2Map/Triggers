@@ -221,7 +221,6 @@
         <Action Type="FunctionCall" Id="6D4E5E97"/>
         <Action Type="FunctionCall" Id="1474433A"/>
         <Action Type="FunctionCall" Id="2745056D"/>
-        <Action Type="FunctionCall" Id="4ACA51FF"/>
     </Element>
     <Element Type="FunctionCall" Id="3647B95E">
         <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000120"/>
@@ -334,18 +333,6 @@
         <ParameterDef Type="ParamDef" Library="Ntve" Id="00000182"/>
         <ValueType Type="trigger"/>
         <ValueElement Type="Trigger" Id="55BF3AF0"/>
-    </Element>
-    <Element Type="FunctionCall" Id="4ACA51FF">
-        <Disabled/>
-        <FunctionDef Type="FunctionDef" Library="Ntve" Id="D2CACC80"/>
-        <Parameter Type="Param" Id="05AE1912"/>
-    </Element>
-    <Element Type="Param" Id="05AE1912">
-        <ParameterDef Type="ParamDef" Library="Ntve" Id="17A5EC1D"/>
-        <FunctionCall Type="FunctionCall" Id="16CABCD0"/>
-    </Element>
-    <Element Type="FunctionCall" Id="16CABCD0">
-        <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000279"/>
     </Element>
     <Element Type="Trigger" Id="439263A3">
         <Action Type="FunctionCall" Id="460B2D50"/>

@@ -12,6 +12,19 @@ void lib1C156DFE_InitLibraries () {
     libVCMI_InitVariables();
 }
 
+// Variable Initialization
+bool lib1C156DFE_InitVariables_completed = false;
+
+void lib1C156DFE_InitVariables () {
+    if (lib1C156DFE_InitVariables_completed) {
+        return;
+    }
+
+    lib1C156DFE_InitVariables_completed = true;
+
+    lib1C156DFE_gv_pAN_DURATION = 2.0;
+}
+
 // Presets
 // Functions
 void lib1C156DFE_gf_CinematicFailure (int lp_player, point lp_panPoint, fixed lp_radiusReveal, text lp_message, fixed lp_afterDuration) {
@@ -45,6 +58,54 @@ void lib1C156DFE_gf_CinematicModeTransition (bool lp_onOffOptions, playergroup l
     }
     Wait(lp_duration, c_timeGame);
     libNtve_gf_CinematicMode(lp_onOffOptions, lp_players, 0.0);
+}
+
+trigger auto_lib1C156DFE_gf_ShowPointWithAlert_Trigger = null;
+point auto_lib1C156DFE_gf_ShowPointWithAlert_lp_point;
+bool auto_lib1C156DFE_gf_ShowPointWithAlert_lp_makePing;
+
+void lib1C156DFE_gf_ShowPointWithAlert (point lp_point, bool lp_makePing) {
+    auto_lib1C156DFE_gf_ShowPointWithAlert_lp_point = lp_point;
+    auto_lib1C156DFE_gf_ShowPointWithAlert_lp_makePing = lp_makePing;
+
+    if (auto_lib1C156DFE_gf_ShowPointWithAlert_Trigger == null) {
+        auto_lib1C156DFE_gf_ShowPointWithAlert_Trigger = TriggerCreate("auto_lib1C156DFE_gf_ShowPointWithAlert_TriggerFunc");
+    }
+
+    TriggerExecute(auto_lib1C156DFE_gf_ShowPointWithAlert_Trigger, false, false);
+}
+
+bool auto_lib1C156DFE_gf_ShowPointWithAlert_TriggerFunc (bool testConds, bool runActions) {
+    point lp_point = auto_lib1C156DFE_gf_ShowPointWithAlert_lp_point;
+    bool lp_makePing = auto_lib1C156DFE_gf_ShowPointWithAlert_lp_makePing;
+
+    // Variable Declarations
+    point lv_p_camplayer;
+    int lv_ping;
+
+    // Automatic Variable Declarations
+    // Variable Initialization
+    lv_p_camplayer = CameraGetTarget(lib1C156DFE_gv_p1_USER);
+    lv_ping = c_invalidPingId;
+
+    // Implementation
+    if ((DistanceBetweenPoints(lp_point, lv_p_camplayer) > 20.0)) {
+        CameraPan(lib1C156DFE_gv_p1_USER, lp_point, lib1C156DFE_gv_pAN_DURATION, -1, 10.0, false);
+    }
+
+    if ((lp_makePing == true)) {
+        SoundPlayForPlayer(SoundLink("Ping", -1), c_maxPlayers, PlayerGroupAll(), 100.0, 0.0);
+        libNtve_gf_CreatePingFacingAngle(PlayerGroupAll(), "PingTriangle", lp_point, Color(100.00, 100.00, 0.00), 4.0, 270.0);
+        lv_ping = PingLastCreated();
+    }
+
+    return true;
+}
+
+void lib1C156DFE_gf_SetPanDuration (fixed lp_duration) {
+    // Automatic Variable Declarations
+    // Implementation
+    lib1C156DFE_gv_pAN_DURATION = lp_duration;
 }
 
 actor lib1C156DFE_gf_CreateUnitSelectCampaign (string lp_unitSelect, point lp_point) {
@@ -106,5 +167,6 @@ void lib1C156DFE_InitLib () {
     lib1C156DFE_InitLib_completed = true;
 
     lib1C156DFE_InitLibraries();
+    lib1C156DFE_InitVariables();
 }
 
