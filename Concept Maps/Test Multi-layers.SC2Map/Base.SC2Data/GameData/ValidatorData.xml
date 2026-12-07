@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CValidatorLocationPlacement id="PlacementSubmarineLvl1">
+        <Unit value="SubmarineLvl1"/>
+        <Range value="0"/>
+    </CValidatorLocationPlacement>
+    <CValidatorLocationPlacement id="PlacementSubmarineLvl2">
+        <Unit value="SubmarineLvl2"/>
+        <Range value="0"/>
+    </CValidatorLocationPlacement>
+</Catalog>

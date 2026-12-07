@@ -1,0 +1,320 @@
+//==================================================================================================
+// 
+// Generated Map Script
+// 
+// Name:   Just Another StarCraft II Map
+// 
+//==================================================================================================
+include "TriggerLibs/NativeLib"
+
+//--------------------------------------------------------------------------------------------------
+// Library Initialization
+//--------------------------------------------------------------------------------------------------
+void InitLibs () {
+    libNtve_InitLib();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Global Variables
+//--------------------------------------------------------------------------------------------------
+string gv_lIGHT_UNDERWATER;
+string gv_lIGHT_LAB;
+unit gv_mAIN_SUBMARINE;
+unit gv_hERO;
+unit gv_bEACON_LAB;
+unit gv_lAB_SUBMARINE;
+fixed gv_needHeight;
+
+void InitGlobals () {
+    gv_lIGHT_UNDERWATER = "Elsecaro";
+    gv_lIGHT_LAB = "Kaldera_Bunker";
+    gv_mAIN_SUBMARINE = UnitFromId(901480194);
+    gv_hERO = UnitFromId(600367662);
+    gv_lAB_SUBMARINE = UnitFromId(125306298);
+    gv_needHeight = UnitGetHeight(gv_lAB_SUBMARINE);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger Variables
+//--------------------------------------------------------------------------------------------------
+trigger gt_Init;
+trigger gt_InsertDSE;
+trigger gt_removeDSE;
+trigger gt_EnterinUnderwaterfromLab;
+trigger gt_LeaveInLab;
+trigger gt_ActivateLeavingfromUndewater;
+trigger gt_EnterinLab;
+trigger gt_LeaveInUnderwater;
+trigger gt_ShowBeaconLab;
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Init
+//--------------------------------------------------------------------------------------------------
+bool gt_Init_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    CameraApplyInfo(1, CameraInfoFromId(517721781), 0.0, -1, 10.0, true);
+    UnitSetTeamColorIndex(gv_lAB_SUBMARINE, 1);
+    VisRevealArea(1, RegionFromId(3), 0.0, false);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_Init_Init () {
+    gt_Init = TriggerCreate("gt_Init_Func");
+    TriggerAddEventMapInit(gt_Init);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Insert DSE
+//--------------------------------------------------------------------------------------------------
+bool gt_InsertDSE_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryAmbient, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryDoodad, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryAlert, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryUI, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryVoice, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryDeath, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategorySpellOneshotImpact, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategorySpellOneshotLaunch, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryCombat, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryMovement, "Deep");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategorySpell, "Deep");
+
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_InsertDSE_Init () {
+    gt_InsertDSE = TriggerCreate("gt_InsertDSE_Func");
+    TriggerAddEventMapInit(gt_InsertDSE);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: remove DSE
+//--------------------------------------------------------------------------------------------------
+bool gt_removeDSE_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryAmbient, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryDoodad, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryAlert, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryUI, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryVoice, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryDeath, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategorySpellOneshotImpact, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategorySpellOneshotLaunch, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryCombat, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategoryMovement, "Deep");
+    SoundChannelDSPRemove(PlayerGroupAll(), c_soundCategorySpell, "Deep");
+
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_removeDSE_Init () {
+    gt_removeDSE = TriggerCreate("gt_removeDSE_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Enter in Underwater (from Lab)
+//--------------------------------------------------------------------------------------------------
+bool gt_EnterinUnderwaterfromLab_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    RegionPlayableMapSet(RegionFromId(3));
+    GameSetLighting(gv_lIGHT_UNDERWATER, 0.0);
+    TriggerExecute(gt_InsertDSE, true, false);
+    libNtve_gf_SwooshCamera(1, ((CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance)) - 8.0), CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance), RegionGetCenter(RegionFromId(2)), 2.5);
+    CameraLockInput(1, false);
+    CinematicFade(true, 1.0, c_fadeStyleNormal, Color(0.00, 0.00, 0.00), 0.0, true);
+    libNtve_gf_CinematicMode(false, PlayerGroupAll(), c_transitionDurationDefault);
+    libNtve_gf_PauseUnit(gv_mAIN_SUBMARINE, false);
+    TriggerEnable(gt_ActivateLeavingfromUndewater, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_EnterinUnderwaterfromLab_Init () {
+    gt_EnterinUnderwaterfromLab = TriggerCreate("gt_EnterinUnderwaterfromLab_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Leave (In Lab)
+//--------------------------------------------------------------------------------------------------
+bool gt_LeaveInLab_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    libNtve_gf_PauseUnit(EventUnit(), true);
+    libNtve_gf_CinematicMode(true, PlayerGroupAll(), c_transitionDurationDefault);
+    libNtve_gf_SwooshCamera(1, ((CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance)) + 8.0), CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance), RegionGetCenter(EventUnitRegion()), 1.5);
+    CameraLockInput(1, true);
+    CinematicFade(false, 1.0, c_fadeStyleNormal, Color(0.00, 0.00, 0.00), 0.0, true);
+    TriggerExecute(gt_EnterinLab, true, false);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_LeaveInLab_Init () {
+    gt_LeaveInLab = TriggerCreate("gt_LeaveInLab_Func");
+    TriggerAddEventUnitRegion(gt_LeaveInLab, UnitRefFromVariable("gv_mAIN_SUBMARINE"), RegionFromId(2), true);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Activate Leaving from Undewater
+//--------------------------------------------------------------------------------------------------
+bool gt_ActivateLeavingfromUndewater_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    TriggerEnable(gt_LeaveInLab, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_ActivateLeavingfromUndewater_Init () {
+    gt_ActivateLeavingfromUndewater = TriggerCreate("gt_ActivateLeavingfromUndewater_Func");
+    TriggerAddEventUnitRegion(gt_ActivateLeavingfromUndewater, UnitRefFromVariable("gv_mAIN_SUBMARINE"), RegionFromId(2), false);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Enter in Lab
+//--------------------------------------------------------------------------------------------------
+bool gt_EnterinLab_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    RegionPlayableMapSet(RegionFromId(4));
+    GameSetLighting(gv_lIGHT_LAB, 0.0);
+    TriggerExecute(gt_removeDSE, true, false);
+    VisRevealArea(1, RegionFromId(5), 5.0, false);
+    libNtve_gf_SwooshCamera(1, ((CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance)) - 8.0), CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance), UnitGetPosition(gv_lAB_SUBMARINE), 2.5);
+    CameraLockInput(1, false);
+    CinematicFade(true, 1.0, c_fadeStyleNormal, Color(0.00, 0.00, 0.00), 0.0, true);
+    Wait(0.25, c_timeGame);
+    UnitSetHeight(gv_lAB_SUBMARINE, gv_needHeight, 1.5);
+    Wait(1.5, c_timeGame);
+    libNtve_gf_CinematicMode(false, PlayerGroupAll(), c_transitionDurationDefault);
+    UnitSetPosition(gv_hERO, RegionGetCenter(RegionFromId(1)), false);
+    libNtve_gf_ShowHideUnit(gv_hERO, true);
+    libNtve_gf_PauseUnit(gv_hERO, false);
+    TriggerEnable(gt_ShowBeaconLab, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_EnterinLab_Init () {
+    gt_EnterinLab = TriggerCreate("gt_EnterinLab_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Leave (In Underwater)
+//--------------------------------------------------------------------------------------------------
+bool gt_LeaveInUnderwater_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    UnitKill(gv_bEACON_LAB);
+    libNtve_gf_CinematicMode(true, PlayerGroupAll(), c_transitionDurationDefault);
+    libNtve_gf_SwooshCamera(1, CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance), ((CameraInfoGetValue(CameraInfoDefault(), c_cameraValueDistance)) - 8.0), UnitGetPosition(gv_lAB_SUBMARINE), 1.5);
+    CameraLockInput(1, true);
+    CinematicFade(false, 1.0, c_fadeStyleNormal, Color(0.00, 0.00, 0.00), 0.0, true);
+    TriggerExecute(gt_EnterinUnderwaterfromLab, true, false);
+    libNtve_gf_PauseUnit(gv_hERO, true);
+    libNtve_gf_ShowHideUnit(gv_hERO, false);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_LeaveInUnderwater_Init () {
+    gt_LeaveInUnderwater = TriggerCreate("gt_LeaveInUnderwater_Func");
+    TriggerEnable(gt_LeaveInUnderwater, false);
+    TriggerAddEventUnitRegion(gt_LeaveInUnderwater, UnitRefFromVariable("gv_hERO"), RegionFromId(1), true);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Show Beacon (Lab)
+//--------------------------------------------------------------------------------------------------
+bool gt_ShowBeaconLab_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    TriggerEnable(gt_LeaveInUnderwater, true);
+    if ((UnitIsValid(gv_bEACON_LAB) == true)) {
+        return true;
+    }
+
+    libNtve_gf_CreateUnitsWithDefaultFacing(1, "Beacon_NovaSmall", 0, 0, RegionGetCenter(EventUnitRegion()));
+    gv_bEACON_LAB = UnitLastCreated();
+    UnitSetInfoText(UnitLastCreated(), StringExternal("Param/Value/4ABA3709"), StringExternal("Param/Value/11BC15CF"), StringExternal("Param/Value/8A7774C7"));
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_ShowBeaconLab_Init () {
+    gt_ShowBeaconLab = TriggerCreate("gt_ShowBeaconLab_Func");
+    TriggerEnable(gt_ShowBeaconLab, false);
+    TriggerAddEventUnitRegion(gt_ShowBeaconLab, UnitRefFromVariable("gv_hERO"), RegionFromId(1), false);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger Initialization
+//--------------------------------------------------------------------------------------------------
+void InitTriggers () {
+    gt_Init_Init();
+    gt_InsertDSE_Init();
+    gt_removeDSE_Init();
+    gt_EnterinUnderwaterfromLab_Init();
+    gt_LeaveInLab_Init();
+    gt_ActivateLeavingfromUndewater_Init();
+    gt_EnterinLab_Init();
+    gt_LeaveInUnderwater_Init();
+    gt_ShowBeaconLab_Init();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Map Initialization
+//--------------------------------------------------------------------------------------------------
+void InitMap () {
+    InitLibs();
+    InitGlobals();
+    InitTriggers();
+}

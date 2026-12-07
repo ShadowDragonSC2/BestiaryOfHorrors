@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Regions>
+    <region id="1">
+        <name value="Leaves from Lab"/>
+        <shape type="circle">
+            <center value="153,66"/>
+            <radius value="0.5"/>
+        </shape>
+    </region>
+    <region id="2">
+        <name value="Enter in Lab"/>
+        <shape type="diamond">
+            <center value="83.063,64.6867"/>
+            <width value="4.5961"/>
+            <height value="5.8327"/>
+        </shape>
+    </region>
+    <region id="3">
+        <name value="Underwater"/>
+        <color value="255,0,0,0"/>
+        <shape type="rect">
+            <quad value="26,4.5,110.5,81.5"/>
+        </shape>
+    </region>
+    <region id="4">
+        <name value="Laboratory"/>
+        <color value="255,0,0,0"/>
+        <shape type="rect">
+            <quad value="134.5,49,181,99"/>
+        </shape>
+    </region>
+    <region id="5">
+        <name value="Reveal - Lab Area pool"/>
+        <shape type="diamond">
+            <center value="150.5,62.5"/>
+            <width value="7.7773"/>
+            <height value="12.0195"/>
+        </shape>
+    </region>
+</Regions>

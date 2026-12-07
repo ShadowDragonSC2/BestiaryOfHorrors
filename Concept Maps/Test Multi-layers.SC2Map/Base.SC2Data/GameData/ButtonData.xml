@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CButton default="1" id="SubmarineToLevel">
+        <?token id="num" type="int32" value="0"?>
+        <TintRacially value="1"/>
+        <Icon value="Assets\Textures\btn-number-##num##.dds"/>
+    </CButton>
+    <CButton id="SubmarineToLevel1" parent="SubmarineToLevel" num="1"/>
+    <CButton id="SubmarineToLevel2" parent="SubmarineToLevel" num="2"/>
+    <CButton id="SubmarineToLevel3" parent="SubmarineToLevel" num="3"/>
+    <CButton id="SubmarineToLevel4" parent="SubmarineToLevel" num="4"/>
+</Catalog>

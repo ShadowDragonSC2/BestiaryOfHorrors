@@ -1,0 +1,2021 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlacedObjects Version="27">
+    <ObjectDoodad Id="593529813" Position="62.2148,57.74,7.9995" Rotation="0.386" Scale="1.0522,1.0522,1.0522" Type="Elsecaro_Bush2x2" TintColor="32,98,208">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1945817173" Variation="2" Position="182.9382,26.5703,9.9995" Rotation="4.6865" Scale="0.8566,0.8566,0.8566" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1817234334" Variation="1" Position="173.0971,14.3635,9.9995" Rotation="5.201" Scale="0.9877,0.9877,0.9877" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="689453093" Variation="4" Position="49.5,43,8" Rotation="4.0302" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="836658777" Variation="1" Position="58.5,58,8" Rotation="1.3251" Scale="1.5456,1.5456,1.5456" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1488213052" Variation="3" Position="155.6384,26.705,7.474" Rotation="1.8771" Scale="1.399,1.399,0.8435" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="262022219" Position="171.452,73.4755,7.9992" Rotation="2.724" Scale="2.5688,2.5688,2.5688" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="310553060" Variation="1" Position="160.1777,16.8002,7.9833" Rotation="6.1472" Scale="0.9606,0.9606,0.9606" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="449401392" Position="159.1984,71.85,7.9995" Rotation="6.2788" Scale="1,1,1" Type="JarbanMinor_MiningSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="293657603" Variation="6" Position="69.2983,33.8928,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="277425222" Variation="1" Position="156.2697,8.1235,7.9995" Rotation="0.432" Scale="0.9826,0.9826,0.9826" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="208088369" Position="172,70,8.0036" Rotation="3.9267" Scale="1,1,1" Type="MoebiusLabZergCrates">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1988849630" Variation="1" Position="169.5895,20.6577,9.9995" Rotation="4.4257" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1934620281" Position="149.7917,24.5024,8.243" Rotation="0.6154" Scale="4.5097,4.5097,4.2453" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1203035528" Variation="1" Position="179.9824,23.711,11.9948" Rotation="2.8381" Scale="0.9133,0.9133,0.9133" Type="CharDuneRockGiant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="131197421" Variation="3" Position="187.8896,12.567,9.9995" Rotation="1.9384" Scale="0.9663,0.9663,0.9663" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="584729825" Variation="6" Position="152.9042,9.6652,8.0017" Rotation="5.505" Scale="0.9506,0.9506,0.9506" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1093384052" Variation="2" Position="167.9982,26.3254,10.0087" Rotation="2.6008" Scale="0.9973,0.9973,0.9973" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="504764303" Variation="2" Position="171.5,73.5,7.9995" Scale="1,1,1" Type="DecalSpace">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1761680139" Variation="2" Position="162.5231,12.6176,9.9995" Rotation="5.3671" Scale="0.989,0.989,0.989" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2097188786" Variation="6" Position="185.121,29.1647,9.9995" Rotation="1.4663" Scale="1.01,1.01,1.01" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1343324502" Variation="4" Position="79.9594,59.2636,13.6296" Rotation="2.4433" Scale="1,1,1" Type="Shadow_Cliffbuildings">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1728550762" Variation="3" Position="73.3122,65.4782,8" Rotation="1.0864" Scale="0.9748,0.9748,0.9748" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2016269500" Variation="5" Position="49.4277,14.001,10.7458" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="709270058" Variation="5" Position="165.6516,26.1274,8.0126" Rotation="3.9472" Scale="1,1,1" Type="Elsecaro_Small_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="71629900" Position="59.5,49.5,8" Rotation="3.9233" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="483014284" Position="147.7395,14.462,7.6008" Scale="1,1,1" Type="Elsecaro_SeaShell_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="655979055" Variation="1" Position="69,51,8" Rotation="3.1762" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1337330207" Variation="1" Position="49.9055,43.167,10.0187" Rotation="4.1657" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.2194" Roll="6.217">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="926791574" Variation="2" Position="72.0507,32.9797,10.3857" Rotation="6.0827" Scale="1.1372,1,1.7297" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1425021653" Position="88.6435,64.575,10.56" Rotation="5.3144" Scale="0.9777,1.3395,1.031" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1244437638" Variation="4" Position="160.5092,28.117,8.0026" Rotation="5.6284" Scale="1.03,1.03,1.03" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1041556849" Variation="4" Position="59.9204,18.398,7.9987" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="18,243,40">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1442466322" Variation="12" Position="73.1821,58.796,13.6003" Rotation="5.6926" Scale="1.8146,1.8146,1.8146" Type="ZerusPlantlife" TintColor="208,47,34">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="126322954" Variation="5" Position="68.377,30.6755,11.1486" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="876424634" Position="55.698,49.9895,12.7636" Rotation="0.984" Scale="0.939,0.939,0.939" Type="LightOmniBlue">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1408689501" Variation="1" Position="166.3635,10.2016,9.9995" Rotation="2.575" Scale="1.1538,1.1538,1.1538" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1277921493" Variation="4" Position="180.9057,13.9138,9.9995" Rotation="2.4865" Scale="1.0454,1.0454,1.0454" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1980408657" Variation="2" Position="157.2045,26.1096,7.7124" Rotation="4.3352" Scale="0.9287,0.9287,0.9287" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1548089804" Variation="7" Position="67.2724,60.6271,13.781" Rotation="0.4284" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000" Pitch="0.2402" Roll="6.197">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1196414250" Variation="1" Position="159.9633,8.0776,7.9995" Rotation="1.5908" Scale="1.1533,1.1533,1.1533" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1608587794" Variation="5" Position="47.255,48.7478,10.947" Rotation="5.7036" Scale="1.2836,1.2836,1.2836" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0595" Roll="6.2353">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="37117375" Variation="7" Position="70,20.5,7.9987" Rotation="6.0827" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1857258638" Variation="5" Position="56.2756,18.4335,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2000187986" Variation="5" Position="67.5661,31.3413,11.1486" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2081801364" Position="52.03,49.6293,11.0214" Rotation="0.984" Scale="0.939,0.939,0.939" Type="LightOmniBlue">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1261590219" Position="148.5,80,8.0073" Rotation="0.9482" Scale="1.1396,1.1396,1.1396" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="484666143" Variation="2" Position="161.6428,28.4584,8.0185" Rotation="3.213" Scale="1.039,1.039,1.039" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="64570576" Position="152.417,16.4057,7.476" Scale="1,1,1" Type="Elsecaro_SeaShell_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2066583793" Variation="3" Position="48.8708,42.514,10.0187" Rotation="5.4084" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.181" Roll="0.0087">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="385307643" Position="178.883,17.0234,9.9995" Rotation="0.7541" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1851071552" Variation="6" Position="169.5541,24.1357,9.9916" Rotation="0.472" Scale="1.186,1.186,1.186" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1272756958" Variation="1" Position="61.74,56.3298,7.3364" Rotation="5.562" Scale="1.1274,1.1274,1.1274" Type="ZerusSwampPlantsLarge" TintColor="200,13,13">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="316401352" Variation="1" Position="56.104,50.9035,11.7321" Rotation="4.1137" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.2258" Roll="6.2163">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1625678639" Variation="3" Position="148.1552,12.5588,7.886" Rotation="1.2844" Scale="0.9294,0.9294,0.9294" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="176105864" Variation="4" Position="169.307,12.7714,9.9995" Rotation="3.5766" Scale="0.968,0.968,0.968" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1579198199" Variation="4" Position="70.4812,29.5107,7.9987" Rotation="5.6337" Scale="1.4226,1.4226,1.152" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="751546956" Position="184.0981,13.5812,11.2185" Rotation="0.6154" Scale="2.2587,2.2587,1.9943" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1127572756" Variation="1" Position="67.5,52.5,8" Rotation="2.01" Scale="1.5495,1.5495,1.5495" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="484074700" Variation="1" Position="170.467,14.212,9.9995" Rotation="1.881" Scale="0.9326,0.9326,0.9326" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1293190316" Position="45.075,49.0253,12.7023" Rotation="6.0024" Scale="0.8247,0.8247,0.8247" Type="ZerusPlantlife" TintColor="6,210,174">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="190023241" Variation="7" Position="56,52.5,8" Rotation="0.2956" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1674011340" Variation="4" Position="57.7485,44.16,8.3015" Rotation="5.6245" Scale="0.9877,0.9877,0.9877" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.4448" Roll="0.21">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="233478304" Variation="4" Position="160.8557,17.486,7.9934" Rotation="5.3796" Scale="1,1,1" Type="Elsecaro_Small_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="561576312" Variation="7" Position="69.4104,10.5754,7.9987" Rotation="3.4594" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1567970995" Variation="2" Position="73.3256,54.9294,7.999" Rotation="0.3393" Scale="0.8115,0.8115,0.8115" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="400227075" Variation="7" Position="67.1828,21.928,11.1486" Rotation="5.4606" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1832982120" Variation="1" Position="160.2807,13.5144,9.9995" Rotation="3.318" Scale="0.9738,0.9738,0.9738" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1579191435" Variation="3" Position="178.1601,8.9975,10.0068" Rotation="0.0883" Scale="1.1748,1.1748,1.1748" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1713950507" Variation="2" Position="72.5573,56.5551,7.999" Rotation="0.235" Scale="0.8703,0.8703,0.8703" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1059763233" Variation="1" Position="163.3891,29.7646,7.9995" Rotation="2.0422" Scale="0.8405,0.8405,0.8405" Type="CharCrystalHuge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1901899937" Variation="3" Position="167.301,23.6206,7.9877" Rotation="3.4477" Scale="0.988,0.988,0.988" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="106807725" Variation="3" Position="148.119,68.663,8.0605" Rotation="1.503" Scale="0.972,0.972,0.972" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1641416879" Variation="2" Position="52.5246,12.9511,7.9987" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="18,243,40">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="572133095" Position="175.5532,30.561,11.7653" Rotation="5.051" Scale="1.191,1.191,1.191" Type="CharCrystalLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1463445966" Variation="7" Position="46.1374,49.6657,10.9711" Rotation="5.7031" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0593" Roll="6.157">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="602689382" Variation="1" Position="47.5,47,8" Rotation="6.1977" Scale="1.2404,1.2404,1.2404" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1425218734" Variation="2" Position="142.1083,71.4714,7.9995" Rotation="0.25" Scale="1,1,1" Type="WaterPuddle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="199140473" Variation="5" Position="70.4206,12.8945,13.405" Rotation="4.618" Scale="1,1,1" Type="Elsecaro_Large_Rock" Pitch="6.103" Roll="5.7856">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1968526047" Variation="5" Position="146.855,64.2021,6.1672" Rotation="5.4875" Scale="1,1,1" Type="CompoundSewers_Water_Effects">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2036607366" Variation="2" Position="55.3498,42.97,7.9995" Rotation="0.9265" Scale="1,1,1" Type="Elsecaro_SeaShell_Group" TintColor="40,73,185" Pitch="0.0261" Roll="6.1796">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="88876851" Position="169.7121,13.815,9.9995" Rotation="2.0805" Scale="1.0034,1.0034,1.0034" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2140606179" Position="78.8261,63.2717,12.6596" Rotation="2.3122" Scale="1.6875,1.6875,1.6875" Type="BelShirAlienPlant" TintColor="234,21,175 2.000000" Pitch="5.4978" Roll="0.0183">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="64962113" Variation="6" Position="145.2324,76.559,8.016" Rotation="0.7893" Scale="1,1,1" Type="JarbanMinor_MiningSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1242291054" Position="149.5253,79.863,7.9992" Rotation="5.1481" Scale="1,1,1" Type="ZerusPlantClusterSmall">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1871992531" Variation="2" Position="44,48,8" Rotation="3.1328" Scale="1.5944,1.5944,1.5944" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="932298783" Variation="3" Position="143.816,23.8354,7.9978" Rotation="2.857" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2101044443" Variation="6" Position="164.223,69.5776,7.9846" Rotation="2.356" Scale="1,1,1" Type="BattleStation_Line_Decals">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="227274169" Variation="4" Position="154.4514,25.159,7.4777" Rotation="1.8771" Scale="1.399,1.399,0.8435" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1362660443" Variation="4" Position="62.9086,57.122,7.9995" Rotation="5.7158" Scale="1.831,1.831,1.831" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="981783190" Variation="3" Position="144.5,77.5,10.0905" Rotation="0.7731" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="184,222,54">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="186197714" Variation="3" Position="49,48.5,8" Rotation="3.902" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="221011388" Variation="12" Position="68.5043,31.8945,12.8937" Rotation="6.013" Scale="1.8146,1.8146,1.8146" Type="ZerusPlantlife" TintColor="208,47,34" Pitch="0.6538" Roll="0.2204">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1174934177" Variation="8" Position="182.7048,28.7883,9.9995" Rotation="0.5395" Scale="0.9284,0.9284,0.9284" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1412394098" Position="49,47,10.422" Rotation="5.5327" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group" Pitch="6.1972" Roll="0.1394">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1967268568" Variation="5" Position="182.7922,29.0375,9.9995" Rotation="4.1745" Scale="1.0288,1.0288,1.0288" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1781383768" Position="151.7714,11.7236,8.0092" Rotation="0.17" Scale="0.9536,0.9536,0.9536" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="110042086" Variation="3" Position="177.3173,13.468,9.9995" Rotation="6.1596" Scale="1.0314,1.0314,1.0314" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="296689450" Variation="3" Position="160.3356,27.5263,7.9785" Rotation="2.23" Scale="0.9157,0.9157,0.9157" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="994483096" Variation="6" Position="58.5,55.5,8" Rotation="0.1364" Scale="1.5456,1.5456,1.5456" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="411403732" Variation="1" Position="71.548,45.1904,7.9997" Rotation="5.485" Scale="1.0434,1.0434,1.0434" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="968910743" Variation="3" Position="160.2602,9.4204,8.001" Rotation="1.0551" Scale="0.9206,0.9206,0.9206" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1937286437" Variation="2" Position="62.5,53,8" Rotation="1.0515" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1412557768" Variation="7" Position="67.7526,22.8085,11.1486" Rotation="5.4606" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1429388450" Variation="5" Position="151.772,10.1896,8.0092" Rotation="1.605" Scale="0.9606,0.9606,0.9606" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1474664019" Position="177.4494,22.7634,9.9995" Rotation="5.6335" Scale="0.9611,0.9611,0.9611" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1268370572" Position="69.9704,56.1145,8.4895" Rotation="5.2553" Scale="1,1,1" Type="ZerusTallGrassCluster" TintColor="34,242,34 2.500000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1249513404" Position="66.75,15.5498,9.7687" Rotation="3.7604" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="149,37,197" Pitch="6.2514" Roll="0.191">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="557578946" Variation="4" Position="63.17,21.9804,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1932491399" Variation="5" Position="76.3178,61.2233,7.9997" Rotation="3.956" Scale="1,1,1" Type="Elsecaro_Medium_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="5784249" Variation="4" Position="158.041,14.2426,8.0537" Rotation="5.1948" Scale="0.9812,0.9812,0.9812" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1847568932" Position="66.248,46.0744,7.9987" Rotation="1.065" Scale="0.8906,0.8906,0.8906" Type="LightOmniRed">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="867625367" Variation="5" Position="156.4514,7.7092,7.9904" Rotation="2.373" Scale="0.9936,0.9936,0.9936" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1112410299" Variation="2" Position="64,45.5,8" Rotation="5.829" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1610824212" Position="141.0297,68.91,7.9995" Rotation="2.356" Scale="1,1,1" Type="SupplyTanks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1702677751" Variation="15" Position="58.0822,25.9875,14.8808" Rotation="6.2558" Scale="1.8146,1.8146,1.8146" Type="ZerusPlantlife" TintColor="208,47,34" Pitch="0.011" Roll="5.8303">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="287893761" Variation="5" Position="178.183,13.2707,9.9995" Rotation="1.0981" Scale="1.0656,1.0656,1.0656" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1100093674" Position="171.803,13.307,9.9995" Rotation="1.676" Scale="1.0368,1.0368,1.0368" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1137279189" Variation="1" Position="178.2348,30.2617,9.9912" Rotation="6.1071" Scale="0.9125,0.9125,0.9125" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1771645648" Variation="1" Position="157.7368,72.0417,8.006" Rotation="0.668" Scale="1.0864,1.0864,1.0864" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1501611688" Variation="1" Position="73.6782,49.896,7.9997" Rotation="0.3217" Scale="0.9565,0.9565,0.9565" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1011130566" Variation="1" Position="182.9833,23.693,9.983" Rotation="3.4992" Scale="1.138,1.138,1.138" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1563116640" Variation="1" Position="64.7014,34.64,10.0593" Rotation="2.7304" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="0.063" Roll="6.191">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="428055524" Variation="4" Position="73.3342,45.7861,7.9997" Rotation="4.5415" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1858824470" Position="157.3212,61.5935,8.022" Rotation="3.8771" Scale="1.024,1.024,1.024" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="302569044" Variation="6" Position="47.6166,47.0698,10.9772" Rotation="5.7036" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0595" Roll="6.2353">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="319819305" Variation="1" Position="147.5888,61.5104,7.312" Rotation="2.348" Scale="1,1,1" Type="AlarmLight">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1616426312" Variation="1" Position="145.9604,14.1486,7.787" Rotation="2.1271" Scale="1.0363,1.0363,1.0363" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="731381546" Variation="1" Position="70.5351,57.119,7.9997" Rotation="1.7304" Scale="0.9016,0.9016,0.9016" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1904191716" Variation="2" Position="175.864,18.764,9.9995" Rotation="4.1193" Scale="1.1762,1.1762,1.1762" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="497276293" Variation="3" Position="180.3315,25.961,10.0124" Rotation="2.2678" Scale="1.02,1.02,1.02" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="396594037" Variation="10" Position="150.5241,15.2946,7.3957" Rotation="3.1862" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="702535324" Variation="3" Position="191.7795,25.5385,9.9995" Rotation="0.5593" Scale="1.028,1.028,1.028" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="797627110" Variation="1" Position="71.1555,49.0944,7.9997" Rotation="2.0632" Scale="0.9436,0.9436,0.9436" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1314758561" Variation="2" Position="178.4311,12.22,9.9995" Rotation="4.5798" Scale="0.8666,0.8666,0.8666" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1319536328" Variation="4" Position="185.3166,25.1171,9.9995" Rotation="5.1628" Scale="1.0432,1.0432,1.0432" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="694583985" Position="59.4926,51.8266,11.5751" Rotation="6.0385" Scale="1.0544,1.0544,1.0544" Type="LightOmniBlueLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="302604696" Variation="6" Position="71.2656,9.898,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1076178037" Variation="2" Position="61.251,15.3647,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1577022177" Variation="5" Position="74.1921,56.5146,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="220333045" Variation="2" Position="159,73,10.0712" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1542955553" Position="154.3886,13.9577,9.1572" Rotation="0.6154" Scale="1.8193,1.7214,1.555" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1922718111" Variation="3" Position="141.5,74.5,10.0976" Rotation="0.771" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1718410985" Variation="3" Position="157.5,73.5,10.087" Rotation="5.719" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1016725363" Variation="2" Position="78.88,63.3598,13.4895" Rotation="4.465" Scale="1,1,1" Type="ZerusPlantClusterSmall" TintColor="54,105,182" Pitch="0.8923" Roll="0.789">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="481714615" Variation="2" Position="68.309,6.0178,7.9987" Rotation="5.4975" Scale="0.984,0.984,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="92146282" Variation="10" Position="179.961,19.8483,12.005" Rotation="4.0734" Scale="0.9477,0.9477,0.9477" Type="CharDuneRockLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="94034857" Variation="7" Position="49.47,44.19,10.9694" Rotation="5.7031" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="47,75,208" Pitch="0.0593" Roll="6.157">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1504663246" Position="156.779,72.6945,7.9848" Rotation="5.4882" Scale="1.1396,1.1396,1.1396" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="775030998" Variation="3" Position="69.424,12.9406,7.9987" Rotation="5.1757" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="106399138" Variation="3" Position="174.1376,13.777,9.9995" Rotation="5.3298" Scale="1.128,1.128,1.128" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="962222581" Position="63.8354,42.6738,7.9987" Rotation="0.3012" Scale="1.1623,1.1623,1.1623" Type="LightOmniGreen">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="22260666" Variation="6" Position="166.6982,27.7302,9.9853" Rotation="2.7546" Scale="0.97,0.97,0.97" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="549442430" Variation="5" Position="85.5395,58.0971,14.5615" Scale="1,1,1" Type="Aiur_Plantlife">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1567910667" Variation="6" Position="150.3376,10.182,8.0041" Rotation="3.6218" Scale="0.884,0.884,0.884" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1716566633" Variation="3" Position="156.1828,73.5883,8.0021" Rotation="3.9252" Scale="0.9895,0.9895,0.9895" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="932285690" Variation="2" Position="180.4001,11.9147,9.9995" Rotation="3.623" Scale="1.036,1.036,1.036" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="230680780" Variation="4" Position="150.911,13.5654,7.7302" Rotation="6.2722" Scale="0.973,0.973,0.973" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1236041350" Variation="4" Position="57.7382,45.4516,8.3015" Rotation="5.7045" Scale="0.9877,0.9877,0.9877" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0598" Roll="6.0957">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1538656560" Position="85.237,56.5515,10.813" Rotation="0.929" Scale="1.018,1.018,1.018" Type="Elsecaro_Bush1x1" Pitch="1.0197" Roll="5.2282">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="559888899" Variation="7" Position="81.8613,61.3818,8.378" Rotation="0.055" Scale="1.4848,1.4848,1.4848" Type="Elsecaro_Medium_Rock" Pitch="0.3005" Roll="6.1083">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1000417545" Position="150.6567,22.1726,8.1674" Rotation="1.143" Scale="1,1,1" Type="CompoundSewers_Water_Effects">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="318606655" Variation="2" Position="62.1086,55.472,7.9995" Scale="1.831,1.831,1.831" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1881074464" Variation="2" Position="72.5527,48.1796,8" Rotation="1.0515" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1553671999" Variation="4" Position="68.2946,60.8825,10.8342" Rotation="5.9648" Scale="0.968,0.968,0.968" Type="Aiur_Rock_Cliff_Jungle" Pitch="6.0783" Roll="6.1533">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="574160078" Position="70.3686,20.2165,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="320734202" Position="170,68,7.9995" Rotation="3.9267" Scale="1,1,1" Type="MoebiusLabZergCrates">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1514149000" Variation="2" Position="51.3957,19.9277,10.8571" Rotation="2.9777" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="0.161" Roll="5.6162">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2090694784" Position="163.2873,27.2692,9.2185" Rotation="0.6154" Scale="2.0461,2.0461,1.7817" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2002246957" Variation="2" Position="160.9416,65.3696,8.016" Rotation="3.306" Scale="1,1,1" Type="ColonistSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1207897269" Variation="6" Position="68.4877,34.5585,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="802771971" Variation="2" Position="72.73,59.3034,8" Rotation="0.9216" Scale="0.9653,0.9653,0.9653" Type="Aiur_Rock_Cliff_Jungle_Chunks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2065286409" Variation="4" Position="75.5676,47.4277,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1305872073" Variation="1" Position="67.6301,26.1142,7.9987" Rotation="1.764" Scale="1.8793,1.8793,1.0964" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="510379026" Variation="2" Position="67.5673,55.1218,8" Rotation="3.1325" Scale="1.3395,1.5944,1.1362" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1259004204" Variation="4" Position="59.852,28.5927,7.9987" Rotation="1.86" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="519283317" Variation="4" Position="164.7497,83.7421,7.9985" Rotation="0.7331" Scale="1,1,1" Type="MilitarySupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2017238562" Variation="4" Position="70.7744,59.3723,8" Scale="0.9748,0.9748,0.9748" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="130426599" Variation="3" Position="66.8632,60.0031,13.1806" Rotation="0.1916" Scale="1.2426,1.2426,1.2426" Type="ZerusPlantClusterSmall" TintColor="54,105,182" Pitch="0.9453" Roll="5.5363">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="283585981" Variation="1" Position="70.3374,35.1494,7.9987" Rotation="2.9375" Scale="0.976,0.976,0.976" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1465708311" Variation="1" Position="61.8764,26.715,7.9987" Rotation="0.7592" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1026558317" Variation="3" Position="144.5,75.5,7.9995" Rotation="6.0756" Scale="0.9895,0.9895,0.9895" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="569240434" Variation="4" Position="72.4807,58.2763,13.68" Rotation="0.0998" Scale="1,1,1" Type="JarbanMinor_Grass" TintColor="177,88,35" Pitch="0.63" Roll="5.9902">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1378008505" Variation="3" Position="159.3923,29.641,9.9802" Rotation="1.3681" Scale="0.9436,0.9436,0.9436" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="356684816" Variation="6" Position="51,40.5,8" Rotation="5.7521" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="664124789" Variation="5" Position="69.5456,30.3527,11.1486" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="767097458" Variation="1" Position="156.7224,72.5544,7.9848" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1235725060" Variation="1" Position="71.9514,52.9465,8" Scale="0.9721,0.9721,0.9721" Type="Aiur_Rock_Cliff_Jungle_Chunks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2139726730" Variation="4" Position="72.7021,60.1796,14.133" Rotation="6.2573" Scale="1.482,1.482,1.482" Type="JarbanMinor_Grass" TintColor="177,88,35" Pitch="0.2087" Roll="6.0468">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2010875911" Variation="1" Position="73.722,66.3557,10.693" Rotation="0.3183" Scale="0.968,0.968,0.968" Type="Aiur_Rock_Cliff_Jungle" Pitch="5.634" Roll="0.0134">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="100247407" Variation="4" Position="62.135,21.2153,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1984882209" Variation="1" Position="180.7482,13.9084,9.9995" Rotation="0.5058" Scale="0.859,0.859,0.859" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1737285805" Position="157.9147,28.9238,9.8996" Rotation="5.0078" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1268534184" Position="57.8535,24.6591,7.9987" Rotation="5.8747" Scale="1.0456,1.0456,1.5104" Type="Elsecaro_Bush2x2" TintColor="18,243,40">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="757750490" Variation="1" Position="161.551,72.5661,7.2656" Rotation="0.7851" Scale="1,1,1" Type="AlarmLight">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="229733728" Position="78.3327,60.428,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1968337338" Position="169.5175,75.2663,7.9995" Scale="1,1,1" Type="WaterPuddle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="44538959" Variation="1" Position="170.2067,12.355,9.9995" Rotation="4.6425" Scale="0.974,0.974,0.974" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2137218761" Variation="4" Position="58.6743,30.9523,7.9987" Rotation="3.144" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2064897743" Variation="3" Position="61.5,51,8" Rotation="3.8693" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="848247783" Variation="2" Position="147.344,74.1477,7.9995" Scale="1,1,1" Type="WaterPuddle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1150836819" Position="187.9362,21.992,11.2185" Rotation="0.6154" Scale="1.422,1.422,1.158" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="380508651" Variation="5" Position="177.3132,24.1401,9.9995" Scale="1,1,1" Type="BrokenRocks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1354970992" Variation="7" Position="146.5,70.5,7.9992" Rotation="3.6857" Scale="1,1,1" Type="ZerusPlantClusterSmall">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1615289548" Variation="6" Position="163.4196,70.3786,7.9992" Rotation="2.356" Scale="1,1,1" Type="BattleStation_Line_Decals">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="156526416" Variation="1" Position="58.815,16.379,7.9987" Rotation="0.2211" Scale="1.5446,1.5446,1.402" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="757675926" Variation="3" Position="148.7541,14.611,7.4733" Rotation="1.8771" Scale="1.399,1.399,0.8435" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="165679771" Variation="10" Position="83.5078,55.0273,7.9995" Rotation="5.6928" Scale="1.8146,1.8146,1.8146" Type="ZerusPlantlife" TintColor="208,47,34">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1241068067" Position="74.95,58.0898,12.6596" Rotation="4.7385" Scale="1.6875,1.6875,1.6875" Type="BelShirAlienPlant" TintColor="234,21,175 2.000000" Pitch="5.4978" Roll="0.0183">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1959488549" Variation="2" Position="157.7546,15.0734,8.0444" Rotation="2.625" Scale="1.007,1.007,1.007" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2138861301" Variation="8" Position="55.741,43.5832,7.999" Rotation="3.5256" Scale="1.107,1.107,1.107" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1039032423" Variation="2" Position="63.8061,42.774,7.9987" Rotation="6.179" Scale="1.6347,1.6347,1.6347" Type="ZerusPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="407472570" Variation="5" Position="85.5368,67.4096,10.56" Scale="1.031,1.031,1.031" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1999317398" Position="169.3666,24.535,9.984" Rotation="0.993" Scale="1.012,1.012,1.012" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="713089133" Variation="4" Position="168.2075,25.2358,10.0075" Rotation="5.7177" Scale="0.8686,0.8686,0.8686" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2067653293" Variation="5" Position="58.949,44.4636,8.6823" Rotation="5.7038" Scale="1.2836,1.2836,1.2836" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0595" Roll="6.2353">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1860264949" Variation="5" Position="159.0173,26.8723,7.9592" Rotation="1.2482" Scale="1.0021,1.0021,1.0021" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1823954610" Variation="3" Position="83.74,58.22,10.8095" Rotation="0.6218" Scale="1.018,1.018,1.018" Type="Elsecaro_Bush1x1" TintColor="4,159,198 2.000000" Pitch="0.018" Roll="5.912">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="577588556" Variation="2" Position="158.9504,62.2194,10.0883" Rotation="0.675" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1596392538" Variation="5" Position="152.8112,10.7185,8.0954" Rotation="3.1066" Scale="1.173,1.173,1.173" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="699238723" Variation="8" Position="186.5866,26.6376,9.9995" Rotation="0.005" Scale="1.0532,1.0532,1.0532" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="163015069" Position="64.3894,34.164,3.9685" Rotation="3.8107" Scale="1.015,1.015,1.015" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1930705210" Variation="3" Position="147.3364,68.847,7.9863" Rotation="3.3942" Scale="0.9787,0.9787,0.9787" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="805007964" Position="47.1455,48.789,10.876" Rotation="3.2385" Scale="0.998,0.998,0.998" Type="LightOmniRedLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1833320058" Variation="4" Position="63.5556,20.966,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1965539739" Variation="1" Position="67.17,55.0598,8.4895" Rotation="5.2553" Scale="1,1,1" Type="ZerusTallGrassCluster" TintColor="34,242,34 2.500000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="525909996" Variation="2" Position="77.8698,55.2897,7.9995" Rotation="0.8125" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="75968683" Position="161.7873,68.1198,12.707" Rotation="3.1228" Scale="2.3825,2.3825,2.3825" Type="LightOmniCyanLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1342392408" Variation="10" Position="152.9638,26.8312,7.3791" Rotation="2.0866" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="294776331" Variation="3" Position="147.8413,71.2568,-1.5385" Rotation="2.0087" Scale="0.9777,1.3395,1.031" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="23934831" Variation="1" Position="180.673,11.932,9.9995" Rotation="1.4648" Scale="1.0451,1.0451,1.0451" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="998362368" Variation="6" Position="60.5,60.5,8" Rotation="1.787" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1703493558" Variation="2" Position="68.6906,49.2446,8" Scale="1.024,1.024,1.024" Type="Aiur_Rock_Cliff_Jungle_Chunks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="435509761" Variation="6" Position="71.4597,16.887,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="824465467" Variation="3" Position="82.768,60.2463,13.2565" Rotation="3.0102" Scale="1.6875,1.6875,1.6875" Type="BelShirAlienPlant" TintColor="234,21,175 2.000000" Pitch="5.4978" Roll="0.0183">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1906962165" Position="51.8222,48.8027,8" Rotation="2.6757" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="904170809" Variation="2" Position="184.9521,28.087,9.9995" Rotation="0.3928" Scale="0.832,0.832,0.832" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="226487617" Variation="4" Position="74.6518,51.1123,8" Rotation="6.0383" Scale="0.9824,0.9824,0.9824" Type="Aiur_Rock_Cliff_Jungle_Chunks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1740285153" Position="62.2873,51.2021,7.9987" Rotation="3.3637" Scale="0.944,0.944,0.944" Type="LightOmniGreen">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="970985676" Variation="4" Position="60.3493,59.5883,7.9995" Rotation="4.5317" Scale="0.9013,0.9013,0.9013" Type="Elsecaro_Bush2x2" TintColor="32,98,208">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="73128819" Position="145.5612,69.575,8.118" Rotation="4.303" Scale="0.9633,0.9633,0.9633" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1364638570" Variation="4" Position="64.5625,18.9958,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1019151755" Variation="1" Position="185.5085,10.4086,9.9995" Rotation="2.8913" Scale="0.8913,0.8913,0.8913" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="212246504" Variation="5" Position="61.0505,14.1008,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="180187528" Variation="8" Position="179.474,21.6933,11.9921" Rotation="3.6035" Scale="0.9863,0.9863,0.9863" Type="CharDuneRockLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1459124090" Variation="3" Position="56.97,15.98,7.9987" Rotation="5.875" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="18,243,40">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="646483397" Variation="2" Position="182.5197,16.5583,9.999" Rotation="1.8513" Scale="1.1423,1.1423,1.1423" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1327394779" Variation="6" Position="161.7963,72.0058,7.9995" Rotation="2.356" Scale="1,1,1" Type="BattleStation_Line_Decals">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="220012041" Position="170.2382,12.7021,11.2185" Rotation="0.6154" Scale="2.5595,2.5595,2.2951" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="327094965" Variation="1" Position="94.6936,64.6223,9.22" Rotation="0.8288" Scale="0.9777,1.3395,1.031" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1873976194" Variation="4" Position="189.7675,19.647,9.9995" Scale="1,1,1" Type="BrokenRocks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="984434233" Variation="1" Position="56.3095,26.3281,9.997" Rotation="3.5375" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.2824" Roll="6.1928">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1202762407" Variation="6" Position="68.9807,10.7692,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1526111081" Variation="7" Position="67.1572,25.217,11.1486" Rotation="5.4606" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="644561210" Variation="6" Position="70.467,33.57,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2089329078" Variation="7" Position="65.5,51,8" Rotation="5.3845" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1221744472" Variation="2" Position="184.6857,29.5856,9.9995" Rotation="2.0085" Scale="0.9897,0.9897,0.9897" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="758902257" Variation="4" Position="64.5083,24.811,11.0168" Rotation="0.8122" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2034705495" Variation="3" Position="66.6005,31.4477,7.9987" Rotation="4.351" Scale="1.4226,1.4226,1.152" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="87352020" Variation="1" Position="67.7482,30.8466,10.619" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="69,38,159 3.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="865441074" Variation="3" Position="65.5698,31.3198,10.619" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="69,38,159 3.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1280547443" Variation="2" Position="65.6098,53.14,8.2094" Rotation="4.808" Scale="1.2426,1.2426,1.2426" Type="ZerusPlantClusterSmall" TintColor="36,253,204 2.000000" Pitch="0.9375" Roll="0.0817">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="69388295" Variation="2" Position="168.2446,69.4853,7.9995" Scale="1,1,1" Type="WaterPuddle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1830855970" Variation="4" Position="167.7905,22.746,7.9931" Rotation="3.2797" Scale="1.0202,1.0202,1.0202" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1229868193" Variation="2" Position="78.6752,62.3173,7.9997" Rotation="6.1308" Scale="1.0283,1.0283,1.0283" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="958765475" Variation="1" Position="175.3786,19.7341,9.9995" Rotation="2.9448" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2051349484" Variation="8" Position="54.5842,44.0466,7.999" Rotation="3.7304" Scale="1.1047,1.1047,1.1047" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="529794574" Variation="2" Position="147.8122,69.046,7.9895" Rotation="2.5651" Scale="1.079,1.079,1.079" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1981848007" Variation="2" Position="62.0556,22.3217,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="666565634" Position="176.425,29.5915,9.9995" Rotation="5.6992" Scale="0.9018,0.9018,0.9018" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1813401230" Variation="7" Position="70.1706,56.9865,7.1457" Rotation="4.3486" Scale="1,1,0.5688" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="525262166" Position="184.344,21.3586,9.9995" Rotation="1.5463" Scale="1.1228,1.1228,1.1228" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="199636714" Variation="4" Position="155.5935,25.5087,7.4926" Rotation="0.305" Scale="1,1,1" Type="Elsecaro_SeaShell_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1865318836" Variation="7" Position="59.7265,13.6445,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="35183488" Variation="2" Position="183.8974,28.4365,9.9995" Rotation="2.7402" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="696847422" Variation="1" Position="75.0014,60.324,7.9997" Rotation="1.3723" Scale="0.9106,0.9106,0.9106" Type="Elsecaro_Bush1x1">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1965717800" Variation="13" Position="157,78,7.9995" Rotation="2.356" Scale="1,1,1" Type="DecalSpace">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="257908594" Variation="2" Position="161.8754,29.4536,8" Rotation="4.3718" Scale="0.879,0.879,0.879" Type="CharCrystal">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1772635693" Position="51.16,50.2,9.8896" Rotation="5.5412" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1961120734" Position="147.9616,63.399,-5.0671" Rotation="3.1228" Scale="2.3825,2.3825,2.3825" Type="LightOmniCyanLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="588596214" Variation="3" Position="48.1887,18.3862,7.9987" Rotation="2.0231" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="638761056" Position="84.479,64.7802,11.546" Rotation="5.58" Scale="1,1,1" Type="ShadowCore_AsteroidBase_DockingBay">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1043873363" Variation="3" Position="146.7775,77.9772,7.9995" Scale="1,1,1" Type="JarbanMinor_MiningSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1278535277" Variation="1" Position="159.595,64.36,7.9995" Scale="1,1,1" Type="ColonistSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1185971568" Variation="16" Position="43.768,47.6257,12.0666" Rotation="6.0024" Scale="0.8247,0.8247,0.8247" Type="ZerusPlantlife" TintColor="6,210,174">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1868251161" Variation="4" Position="50.5527,14.3395,7.9987" Rotation="0.2214" Scale="1.5446,1.5446,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="911137597" Variation="1" Position="64.5,43.5,8" Rotation="5.2961" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1279799733" Variation="4" Position="57,54,8" Rotation="2.4794" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="891326815" Position="84.828,52.8205,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2108045156" Variation="1" Position="50.4228,44.1635,10.992" Rotation="5.703" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="47,75,208" Pitch="0.0593" Roll="6.157">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="397206938" Variation="4" Position="191.5546,17.3908,9.9995" Rotation="2.6901" Scale="1.1594,1.1594,1.1594" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="491351002" Variation="4" Position="61.8327,55.076,8.7194" Rotation="1.7001" Scale="1,1,1" Type="ZerusPlantClusterSmall" TintColor="52,74,228" Pitch="0.3664" Roll="6.283">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1997085793" Position="179.0354,30.865,10.0297" Rotation="0.0136" Scale="0.9611,0.9611,0.9611" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="759263870" Variation="5" Position="158.2734,8.4516,7.9995" Rotation="3.3774" Scale="1.0263,1.0263,1.0263" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1212125417" Variation="1" Position="63.897,45.39,7.9995" Rotation="0.6547" Scale="1.0158,1.0158,1.0158" Type="Elsecaro_Bush4x4" TintColor="49,176,160">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="347353670" Variation="2" Position="190.745,15.481,9.9995" Rotation="2.4738" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1141454638" Position="54.9587,42.6306,7.999" Rotation="4.7827" Scale="1.0988,1.0988,1.0988" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1360276961" Variation="7" Position="158.7846,10.7031,7.9958" Rotation="2.4245" Scale="1.0373,1.0373,1.0373" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="89669663" Position="49.804,43.3112,11.5751" Rotation="6.0385" Scale="1.0544,1.0544,1.0544" Type="LightOmniBlueLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="185773127" Variation="7" Position="57.5793,26.2614,7.9987" Rotation="3.262" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="64484224" Variation="7" Position="74.2631,31.7773,14.041" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="955487184" Position="181.4658,21.9584,11.9995" Rotation="0.9106" Scale="1.1557,1.1557,1.1557" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1534111237" Variation="10" Position="183.9936,28.7927,9.9995" Rotation="3.9887" Scale="0.963,0.963,0.963" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="746165758" Position="50.5756,43.2216,10.992" Rotation="5.7031" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="47,75,208" Pitch="0.0593" Roll="6.157">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1412715838" Variation="6" Position="47,51.5,8" Rotation="1.909" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="734053679" Variation="2" Position="145.5,77,8.9497" Rotation="0.771" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1394072308" Position="158.1533,10.613,8.022" Rotation="2.196" Scale="1.1354,1.1354,1.1354" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1114027454" Variation="2" Position="68.1293,28.8295,7.9987" Rotation="6.0827" Scale="1.4226,1.4226,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1674970159" Variation="1" Position="152.5,79.5,8.1762" Rotation="5.6787" Scale="0.9895,0.9895,0.9895" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="412004499" Variation="1" Position="79.4287,61.998,7.9997" Rotation="4.8828" Scale="1.4357,1.4357,1.4357" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1490316580" Position="146.0898,78.777,10.6616" Rotation="0.5053" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="184,222,54">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="537173200" Position="157.3903,25.8891,7.7058" Rotation="2.1237" Scale="0.976,0.976,0.976" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="412970023" Position="81.3903,47.0317,7.9997" Rotation="2.4934" Scale="0.9653,0.9653,0.9653" Type="Elsecaro_Bush2x2">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1519897891" Variation="5" Position="79.8833,62.9677,14.3747" Rotation="0.4443" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000" Pitch="0.568" Roll="5.5432">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="53269191" Variation="9" Position="165.633,26.0705,8.0126" Rotation="2.087" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2134183565" Variation="8" Position="167.603,26.191,9.9768" Rotation="3.394" Scale="1.1384,1.1384,1.1384" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1544738062" Variation="6" Position="73.8474,29.4863,7.9987" Rotation="5.7297" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1165242750" Variation="3" Position="144.089,17.9553,9.989" Rotation="4.4257" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1482044384" Variation="9" Position="80.6357,60.434,8.476" Rotation="0.1433" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000" Pitch="0.054" Roll="5.8908">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1538652302" Variation="3" Position="157.522,60.5388,10.27" Rotation="3.9475" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1309335681" Variation="3" Position="68.6166,33.6696,10.3857" Rotation="0.506" Scale="1.5915,1.4038,1.7297" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1743043830" Variation="3" Position="63.4768,56.7102,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1179050580" Variation="4" Position="178.2968,13.238,9.9995" Rotation="0.93" Scale="0.9711,0.9711,0.9711" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="406251639" Variation="2" Position="70.9846,17.5141,13.7263" Rotation="0.8728" Scale="0.8652,0.9565,0.4423" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1756901017" Variation="1" Position="49.7517,42.7795,10.992" Rotation="5.2414" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="47,75,208" Pitch="0.1108" Roll="6.1948">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1803335124" Variation="1" Position="70.1572,54.3215,8.4895" Rotation="1.3283" Scale="1,1,1" Type="ZerusTallGrassCluster" TintColor="34,242,34 2.500000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1467728235" Variation="4" Position="76.91,62.0397,7.9995" Rotation="3.3674" Scale="0.9782,0.9782,0.9782" Type="Elsecaro_Bush1x1" TintColor="176,34,130 2.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2067968075" Variation="4" Position="156.8566,63.6276,-1.5385" Rotation="3.1196" Scale="0.9777,1.3395,1.031" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1598322001" Position="74.5732,56.239,8.5915" Rotation="3.4394" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1604306465" Variation="1" Position="58.0341,29.033,10.619" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="69,38,159 3.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="505695162" Variation="4" Position="65.8776,29.37,7.9987" Rotation="6.0827" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1579011523" Variation="4" Position="74.2485,19.3496,7.9987" Rotation="1.3322" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1245029883" Variation="3" Position="57.2893,28.8476,7.9987" Rotation="1.3657" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="834962082" Variation="2" Position="149.4523,11.841,7.9565" Rotation="6.2722" Scale="0.973,0.973,0.973" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="658769439" Variation="3" Position="76.4177,60.5607,7.9995" Rotation="0.8122" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="384387828" Variation="5" Position="157.8684,12.5634,7.9995" Rotation="2.3845" Scale="0.8686,0.8686,0.8686" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1051526595" Variation="3" Position="163.3112,25.6538,7.9995" Rotation="0.9233" Scale="1.0495,1.0495,1.0495" Type="ChiseledRock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="578113699" Variation="3" Position="70.3994,54.5073,7.9997" Rotation="1.6606" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1155082668" Variation="1" Position="162.6774,28.1174,7.9987" Rotation="1.169" Scale="0.8178,0.8178,0.8178" Type="CharCrystal">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="774940323" Variation="3" Position="163.4458,12.682,9.9995" Rotation="5.597" Scale="0.907,0.907,0.907" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="66805081" Variation="1" Position="172,74,8.0031" Rotation="5.4963" Scale="1,1,1" Type="CastanarMonitorFloor">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1744205532" Position="190.3303,22.473,9.9995" Rotation="3.559" Scale="0.9982,0.9982,0.9982" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1784028707" Variation="2" Position="63.0737,28.4453,7.9987" Rotation="5.1437" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1185163218" Variation="4" Position="77.4355,61.4758,7.9997" Rotation="5.278" Scale="1,1,1" Type="Elsecaro_Medium_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1111420580" Variation="6" Position="79.3698,63.44,14.3796" Rotation="5.951" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="54,105,182 2.000000" Pitch="0.568" Roll="5.5434">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="868521025" Variation="10" Position="154.0527,28.4191,7.3986" Rotation="1.7985" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="653310928" Variation="3" Position="66.24,46.0898,7.9987" Rotation="1.2885" Scale="1.6347,1.6347,1.6347" Type="ZerusPlant" TintColor="142,36,28 1.500000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1116933532" Position="159.6105,10.0017,7.9992" Rotation="5.581" Scale="1.002,1.002,1.002" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1672559063" Variation="4" Position="46.389,23.9125,7.9987" Rotation="3.3195" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="722279180" Position="51.0288,50.9624,13.4631" Rotation="2.4323" Scale="0.9042,0.9042,0.9042" Type="ZerusPlantlife" TintColor="6,210,174" Pitch="0.8986" Roll="6.28">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1057324513" Position="66.5,46.5,8" Rotation="3.4533" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="600405799" Variation="1" Position="49.3693,43.4382,10.0187" Rotation="3.4" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.2824" Roll="6.1928">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1846257572" Variation="3" Position="65.82,23.8762,11.0168" Rotation="0.8122" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="566460896" Variation="3" Position="82.0397,57.16,7.9995" Rotation="5.5722" Scale="1.0983,1.0983,1.0983" Type="Elsecaro_Bush2x2" TintColor="140,3,192 3.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1372725715" Variation="3" Position="56.465,26.129,7.9987" Rotation="5.8747" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="18,243,40">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1105190466" Position="149.1997,61.486,7.2836" Rotation="3.6098" Scale="2.3415,2.3415,2.3415" Type="LightOmniCyanLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1113841543" Variation="2" Position="178.7773,20.2507,12.007" Rotation="3.313" Scale="0.8356,0.8356,0.8356" Type="CharCrystalHuge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2075287492" Variation="2" Position="66.6896,17.882,7.9987" Rotation="4.0673" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="689532811" Position="181.9191,18.7233,12.0085" Rotation="4.3986" Scale="1.143,1.143,1.143" Type="CharCrystalHuge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1698816054" Variation="6" Position="181.2946,22.7854,11.9763" Rotation="1.134" Scale="0.8818,0.8818,0.8818" Type="CharDuneRockGiant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="237230011" Position="66.1166,56.8312,7.9997" Rotation="0.7185" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="722440182" Variation="7" Position="45,48.5,11.7475" Rotation="5.818" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group" Pitch="6.24" Roll="0.157">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="170724994" Variation="4" Position="73.6936,58.3352,13.9514" Rotation="0.0007" Scale="1,1,1" Type="JarbanMinor_Grass" TintColor="210,79,60" Pitch="0.2927" Roll="0.052">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1963121621" Variation="8" Position="78.854,58.7207,7.9997" Scale="1,1,1" Type="Elsecaro_SeaShell">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1503553234" Variation="7" Position="68.821,23.0876,11.1486" Rotation="5.4606" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1870163991" Position="78.5998,58.45,7.981" Rotation="5.3344" Scale="2.0544,2.0544,2.0544" Type="ZerusPoolSparkles" TintColor="14,61,107">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1030735189" Variation="3" Position="64.7744,26.9716,7.9987" Rotation="0.5998" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="433833691" Variation="1" Position="166.6516,27.7404,9.9853" Rotation="2.3415" Scale="1.089,1.089,1.089" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1778115874" Variation="6" Position="70.6713,18.5205,15.1433" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1559000766" Variation="6" Position="64.882,31.1853,7.9987" Rotation="0.522" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="776727211" Variation="2" Position="63.0974,27.1582,10.619" Rotation="3.6472" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="69,38,159 3.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="392542988" Variation="10" Position="149.5388,17.431,7.363" Rotation="2.0866" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1023489043" Variation="1" Position="156.914,30.007,9.937" Rotation="4.4257" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1352007506" Variation="3" Position="63.7407,63.5625,8" Scale="0.9748,0.9748,0.9748" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="479782428" Variation="1" Position="180.0727,31.6875,9.9995" Rotation="5.336" Scale="0.809,0.809,0.809" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="902889948" Position="148.8361,75.5983,10.9262" Rotation="3.1228" Scale="2.48,2.48,2.48" Type="LightOmniCyanLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1016581625" Variation="5" Position="158.865,7.853,8.0112" Rotation="3.9758" Scale="1.0424,1.0424,1.0424" Type="Slayn_TallGrass">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="998906809" Variation="1" Position="171.8681,14.4882,9.9995" Rotation="1.7583" Scale="1.0017,1.0017,1.0017" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1325442408" Variation="4" Position="146.717,68.7736,10.062" Rotation="2.464" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1176397740" Variation="7" Position="67,49,8" Rotation="3.1347" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="97619781" Variation="1" Position="149.173,29.8964,10.01" Rotation="4.4257" Scale="1.1562,1.1562,1.1562" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1636325431" Variation="5" Position="65.113,24.8996,3.9685" Scale="1.015,1.015,1.015" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="816185046" Position="59.0676,51.5551,12.5454" Rotation="2.4321" Scale="0.9042,0.9042,0.9042" Type="ZerusPlantlife" TintColor="34,100,221" Pitch="0.8986" Roll="6.28">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1743935279" Position="62.682,54.615,9.3952" Rotation="4.3933" Scale="1.1662,1.1662,1.1662" Type="LightOmniRedLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="4281262" Variation="7" Position="50,50,8" Rotation="3.0146" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1404025742" Variation="2" Position="58.7172,44.6767,8" Rotation="0.7353" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1239761467" Variation="3" Position="71.4836,57.1743,7.9997" Rotation="0.9738" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="176720134" Position="163.5781,85.0944,7.999" Rotation="5.4848" Scale="1,1,1" Type="MilitarySupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="208617386" Variation="3" Position="62.0844,30.5595,7.9987" Rotation="1.7724" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1094356348" Variation="5" Position="153.121,58.9531,5.8808" Rotation="5.4873" Scale="1,1,1" Type="CompoundSewers_Water_Effects">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1264076487" Variation="3" Position="64.5,48,8" Rotation="0.8034" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="790984323" Variation="3" Position="62.43,50.93,7.9995" Rotation="5.8752" Scale="1.0456,1.0456,1.0456" Type="Elsecaro_Bush2x2" TintColor="18,243,40 2.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1222797954" Variation="3" Position="170.0515,22.1181,9.9995" Rotation="3.4645" Scale="0.8991,0.8991,0.8991" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1963436055" Variation="4" Position="60.9941,55.9472,9.4721" Rotation="5.714" Scale="0.9877,0.9877,0.9877" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="6.283" Roll="0.192">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1485620820" Variation="1" Position="184.4816,20.2644,9.9995" Rotation="0.0451" Scale="1,1,1" Type="Elsecaro_Small_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="308217287" Variation="7" Position="85.656,57.827,7.9997" Rotation="2.675" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1264772880" Variation="5" Position="78.8603,69.9433,10.9941" Rotation="0.637" Scale="0.906,0.906,0.906" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1904214186" Variation="1" Position="158.2973,62.978,7.9821" Rotation="2.531" Scale="1.0556,1.0556,1.0556" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="570182397" Variation="3" Position="160.6037,13.028,9.414" Rotation="2.0866" Scale="1.5397,1.5397,1.5397" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1136551429" Variation="3" Position="69.455,23.4694,7.9987" Rotation="5.9985" Scale="1.3608,1.2343,1.201" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2113873714" Variation="7" Position="150.5,80.5,7.9946" Rotation="6.1018" Scale="1,1,1" Type="ColonistSupplies">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1891825209" Variation="3" Position="169.1086,26.0798,9.9995" Rotation="4.974" Scale="1.0583,1.0583,1.0583" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1312103360" Variation="1" Position="163.5,25.5,7.9995" Rotation="0.7578" Scale="1,1,1" Type="UnbuildableRocks">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="897274201" Variation="4" Position="166.259,25.1218,7.987" Rotation="4.606" Scale="0.8994,0.8994,0.8994" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1619794340" Position="183.9992,19.9863,10.0002" Rotation="3.07" Scale="0.8088,0.8088,0.8088" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="304604150" Variation="5" Position="70.8371,30.9948,11.1486" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="973682066" Variation="4" Position="55.4936,17.2641,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1721802566" Variation="6" Position="45.9616,47.3286,10.947" Rotation="5.7036" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0595" Roll="6.2353">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="579856232" Variation="4" Position="73.3518,55.7604,7.999" Rotation="4.6545" Scale="0.9335,0.9335,0.9335" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1981620516" Variation="1" Position="178.2612,32.0561,11.9855" Rotation="0.6945" Scale="1.083,1.083,1.083" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="913712791" Variation="2" Position="81.545,60.567,7.9997" Rotation="4.6357" Scale="1.3012,1.3012,1.3012" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1445398146" Variation="3" Position="146.4548,69.801,8.022" Rotation="2.9958" Scale="1.1037,1.1037,1.1037" Type="ZerusGroundVines">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="663193907" Variation="2" Position="64.7573,25.7111,11.0168" Rotation="0.8122" Scale="2.4165,2.4165,2.4165" Type="PlantsWasteland" TintColor="39,53,173 2.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1894475219" Variation="2" Position="141.2192,69.2126,9.9394" Rotation="2.4291" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="190520866" Variation="7" Position="47,50.253,10.9711" Rotation="5.7036" Scale="0.811,0.811,0.811" Type="JarbanMinor_Grass" TintColor="210,78,45" Pitch="0.0595" Roll="6.2353">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2139814530" Variation="9" Position="181.881,20.7136,11.9995" Rotation="5.384" Scale="1.0493,1.0493,1.0493" Type="CharDuneRockGiant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1236747141" Variation="4" Position="55,54.5,8" Rotation="0.9677" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="993849795" Variation="4" Position="178.7285,14.1955,9.9995" Rotation="1.9946" Scale="0.8,0.8,0.8" Type="BelShirAlienPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1979625590" Variation="4" Position="89.9863,59.4057,6.5446" Rotation="0.562" Scale="0.9187,0.9187,0.9187" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="629138090" Position="179.7453,29.3542,11.2185" Rotation="0.6154" Scale="3.4033,3.4033,3.1391" Type="LightOmniOrangeLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1383571832" Variation="2" Position="143,76,10.0935" Rotation="0.771" Scale="1,1,1" Type="Shakuras_Vines_Cliffs" TintColor="181,244,11">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="980937737" Variation="2" Position="185.4072,24.994,9.9995" Rotation="5.0642" Scale="0.8454,0.8454,0.8454" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1599669476" Variation="4" Position="171.154,12.869,9.9995" Rotation="5.549" Scale="0.946,0.946,0.946" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="190600499" Variation="4" Position="44.7097,16.3737,7.9987" Rotation="4.5817" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1676847519" Variation="2" Position="50.1655,43.359,10.4313" Rotation="4.1135" Scale="1,1,1" Type="JarbanMinor_Plants" TintColor="56,87,177" Pitch="6.2258" Roll="6.2163">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1295755937" Position="75.894,31.8862,7.9987" Rotation="4.7907" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="727541390" Variation="5" Position="59.8605,24.2702,7.9987" Rotation="4.6682" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1939792917" Position="73.1257,58.3303,13.9016" Rotation="5.7272" Scale="0.9943,0.9943,0.9943" Type="LightOmniRedLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1574334155" Variation="1" Position="58,51.5,8" Rotation="5.76" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2142017722" Variation="4" Position="84.3894,57.8857,13.2565" Rotation="2.2104" Scale="1.6875,1.6875,1.6875" Type="BelShirAlienPlant" TintColor="234,21,175 2.000000" Pitch="5.3483" Roll="0.74">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2031514688" Variation="2" Position="76.8498,55.3598,7.9995" Rotation="3.8918" Scale="0.9633,0.9633,0.9633" Type="Elsecaro_Bush2x2" TintColor="148,39,228 2.000000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1602811746" Variation="1" Position="179.948,17.92,9.9995" Rotation="3.741" Scale="0.8356,0.8356,0.8356" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="752652976" Variation="8" Position="168.5,78.5,8.022" Rotation="0.6142" Scale="1,1,1" Type="ColonistSupplyCrate">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="270003551" Variation="3" Position="49,45.5,8" Rotation="4.7343" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="584985966" Variation="3" Position="83.8232,58.2697,7.9997" Rotation="3.638" Scale="1,1,1" Type="Elsecaro_Large_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+        <Flag Index="NoDoodadFootprint" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1921654607" Position="170.141,8.4028,9.9995" Rotation="0.77" Scale="0.8015,0.8015,0.8015" Type="CharCrystalLarge">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1079132759" Variation="4" Position="64.305,20.0126,7.9995" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1617261734" Variation="6" Position="59.5021,28.1997,11.3295" Rotation="3.7766" Scale="1.247,1.183,1.247" Type="JarbanMinor_Grass" TintColor="210,78,45">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2134618410" Variation="2" Position="62.5,57,8" Rotation="0.8305" Scale="1,1,1" Type="Elsecaro_Medium_Rock_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1122117505" Variation="1" Position="184.984,25.577,9.9995" Rotation="4.386" Scale="0.9287,0.9287,0.9287" Type="Elsecaro_Small_Rock_NoShadow_Group">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1723331610" Variation="4" Position="166.0734,25.8608,7.9912" Rotation="5.1813" Scale="1,1,1" Type="Elsecaro_Small_Rock">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="359698661" Variation="5" Position="71.1755,11.57,7.9987" Rotation="2.0705" Scale="0.9133,0.9133,0.9133" Type="Aiur_Rock_Cliff_Jungle">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="75612678" Position="163.7985,27.8723,7.9995" Rotation="2.0683" Scale="1.02,1.02,1.02" Type="CharCrystal">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1120168931" Variation="4" Position="150.8203,11.6254,7.9724" Rotation="4.4406" Scale="1.0825,1.0825,1.0825" Type="ZerusWaterPlant">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="547959574" Variation="1" Position="178.4602,18.1315,10.0214" Rotation="1.8125" Scale="1.0737,1.0737,1.0737" Type="RedstoneRockSpires">
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="421278725" Variation="10" Position="147.787,16.2055,7.3576" Rotation="2.0866" Scale="1.097,1.097,1.097" Type="ZerusWaterPlant">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectCamera Id="517721781" Position="55.4504,47.3815,0" Rotation="3.1401" Scale="1,1,1" Name="Start Cam" Color="0,0,0,0" CameraTarget="55.4504,47.3815">
+        <CameraValue Index="FieldOfView" Value="27.7998"/>
+        <CameraValue Index="NearClip" Value="0.0998"/>
+        <CameraValue Index="FarClip" Value="600"/>
+        <CameraValue Index="ShadowClip" Value="75"/>
+        <CameraValue Index="Distance" Value="34"/>
+        <CameraValue Index="Pitch" Value="56"/>
+        <CameraValue Index="Yaw" Value="179.9304"/>
+        <CameraValue Index="FocalDepth" Value="8"/>
+        <CameraValue Index="FalloffEnd" Value="8"/>
+    </ObjectCamera>
+    <ObjectUnit Id="266256007" Position="66.6206,31.1445,0" Rotation="5.3647" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1481671084" Position="61.0178,47.9016,0" Rotation="0.243" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1642826077" Position="58.4062,16.2421,0" Rotation="0.175" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="273034676" Position="57.8413,28.138,0" Rotation="6.0932" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="724304246" Position="63.3295,45.7182,0" Rotation="5.567" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1"/>
+    <ObjectUnit Id="1009827507" Position="59.7827,54.9987,0" Rotation="2.1064" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="63306379" Position="72.892,30.7163,0" Rotation="3.0241" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="45961737" Position="70.0971,29.894,0" Rotation="5.7111" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="385972417" Position="73.5236,64.7805,0" Rotation="5.127" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1008842260" Position="57.706,50.47,0" Rotation="3.9614" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="238243945" Position="49.7675,43.4216,0" Rotation="4.4003" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1"/>
+    <ObjectUnit Id="504979942" Position="74.3254,56.7595,0" Rotation="3.9963" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="272034121" Position="49.9667,14.211,0" Rotation="1.1667" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="35962576" Position="56.0917,50.9465,0" Rotation="4.7272" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1996272927" Position="66.1306,59.3115,0" Rotation="1.5773" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1098409196" Position="60.9536,28.241,0" Rotation="4.8063" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="191307740" Position="56.2202,55.5708,0" Rotation="1.2668" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="2083984715" Position="77.7502,65.1843,0" Rotation="3.741" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="132275312" Position="72.3078,59.9423,0" Rotation="3.4101" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1420102715" Position="68.046,50.9685,0" Rotation="6.035" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="396383608" Position="74.1611,63.1296,0" Rotation="4.6237" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1534066424" Position="64.0666,61.2062,0" Rotation="2.5837" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1077844564" Position="46.8276,52.256,0" Rotation="1.3557" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1742801612" Position="75.4433,51.0153,0" Rotation="2.307" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1658173353" Position="74.8027,55.705,0" Rotation="5.0893" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1305559084" Position="70.0864,61.3303,0" Rotation="2.0698" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="901480194" Position="54.9338,47.0117,0" Rotation="3.347" Scale="1,1,1" UnitType="SubmarineLvl1" Player="1"/>
+    <ObjectUnit Id="1824616196" Position="49.0156,49.7766,0" Rotation="1.5244" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1075306368" Position="47.5517,51.2727,0" Rotation="1.6958" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1372289223" Position="69.0788,51.9348,0" Rotation="1.692" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="369988226" Position="49.6965,50.3203,0" Rotation="2.4775" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1490507060" Position="56.4265,54.3103,0" Rotation="5.1616" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="345131976" Position="64.405,25.332,0" Rotation="1.1804" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1712321797" Position="76.9074,66.305,0" Rotation="3.8845" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1500328449" Position="77.1936,31.8432,0" Rotation="5.108" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="940343169" Position="57.7287,50.687,0" Rotation="5.3742" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="66324882" Position="77.4362,50.132,0" Rotation="1.2504" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1025592226" Position="68.1875,55.0537,0" Rotation="1.6665" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1035472933" Position="70.0803,56.3828,0" Rotation="3.6855" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="950608064" Position="156,77,0" Rotation="2.356" Scale="1,1,1" UnitType="CompoundMansion_DoorNE"/>
+    <ObjectUnit Id="1912795422" Position="59.3745,49.4206,0" Rotation="1.8671" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1314780129" Position="72.3684,51.9157,0" Rotation="4.5354" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="178946936" Position="69.2163,59.6823,0" Rotation="4.3476" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="762300162" Position="49.7893,50.1474,0" Rotation="2.7373" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1512972451" Position="57.8352,56.8454,0" Rotation="4.2495" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1975059942" Position="68.933,49.094,0" Rotation="4.2475" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1073526532" Position="73.5446,57.8483,0" Rotation="1.6342" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="233160659" Position="66.3566,60.0717,0" Rotation="2.1467" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="125306298" Position="150.5,63,4.6628" Rotation="3.966" Scale="1,1,1" UnitType="SubmarineLvl2">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1654277568" Position="74.875,54.314,0" Rotation="2.0251" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="2110553775" Position="50.0224,50.3666,0" Rotation="5.5871" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="2129806500" Position="56.0214,52.8093,0" Rotation="1.2526" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="800486268" Position="62.4973,62.9064,0" Rotation="1.0168" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="2091330097" Position="66.5026,21.5097,0" Rotation="0.5424" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1195111446" Position="46.2937,51.1462,0" Rotation="2.4655" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="2043976452" Position="60.8903,48.1467,0" Rotation="0.8847" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="250604146" Position="54.8002,52.7558,0" Rotation="4.8603" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="628496709" Position="57.4968,50.3645,0" Rotation="0.1948" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="752012380" Position="87.7016,59.6364,0" Rotation="3.5854" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="910855401" Position="82.0275,63.1093,0" Rotation="5.6533" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1423043758" Position="44.5871,48.0837,0" Rotation="6.2087" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="565923942" Position="72.2558,51.8281,0" Rotation="5.8828" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="105169549" Position="67.2475,27.9184,0" Rotation="2.2006" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="913596622" Position="69.1425,49.9294,0" Rotation="1.0385" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1792228114" Position="63.457,30.4123,0" Rotation="2.198" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="716134126" Position="76.4965,50.7717,0" Rotation="2.832" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="600367662" Position="156,64,0" Rotation="5.7944" Scale="1,1,1" UnitType="Ghost" Player="1">
+        <Flag Index="UnitHidden" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1461961741" Position="44.5737,48.3056,0" Rotation="5.3715" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1475826473" Position="85.1462,58.0451,0" Rotation="3.6123" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1007616929" Position="78.755,31.3127,0" Rotation="4.618" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius2">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1445842367" Position="68.631,51.0808,0" Rotation="0.4658" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1"/>
+    <ObjectUnit Id="843594061" Position="50.3884,49.2807,0" Rotation="0.825" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1082260390" Position="56.276,51.7731,0" Rotation="4.8603" Scale="1,1,1" UnitType="BLOCKERFlyerLayer3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="386708961" Position="68.8334,23.7937,0" Rotation="3.3386" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1438141152" Position="85.7058,58.1826,0" Rotation="4.1127" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1184472675" Position="84.3295,61.6286,0" Rotation="1.923" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+    <ObjectUnit Id="1017745442" Position="73.8317,31.5092,0" Rotation="0.049" Scale="1,1,1" UnitType="BLOCKERFlyerLayer2Radius2"/>
+    <ObjectUnit Id="200836707" Position="48.0817,47.1994,0" Rotation="2.3894" Scale="1,1,1" UnitType="BLOCKERFlyerLayer1Radius3" Player="1">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+</PlacedObjects>

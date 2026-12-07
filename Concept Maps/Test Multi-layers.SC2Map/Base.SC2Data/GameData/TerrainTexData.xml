@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CTerrainTex id="Elsecaro1">
+        <DoodadEntry Model="Elsecaro_Small_Rock_Group" RandomRotation="1" PlacementRadius="2.000000"/>
+        <DoodadEntry>
+            <Model value="Elsecaro_Medium_Rock_Group"/>
+            <RandomRotation value="1"/>
+            <Probability value="0.500000"/>
+            <PlacementRadius value="5.000000"/>
+        </DoodadEntry>
+    </CTerrainTex>
+</Catalog>

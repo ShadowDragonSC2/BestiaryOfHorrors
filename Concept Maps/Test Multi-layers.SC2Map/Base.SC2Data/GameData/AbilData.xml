@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CAbilMorph default="1" id="SubmarineUpToBase">
+        <?token id="morphUnit" value="Bogus"?>
+        <EditorCategories value="Race:Terran,AbilityorEffectType:Units"/>
+        <Flags index="IgnoreFacing" value="1"/>
+        <InfoArray Unit="##morphUnit##">
+            <SectionArray index="Mover">
+                <DurationArray index="Duration" value="1"/>
+            </SectionArray>
+        </InfoArray>
+    </CAbilMorph>
+    <CAbilMorph id="SubmarineUpTo1" parent="SubmarineUpToBase" morphUnit="SubmarineLvl1">
+        <CmdButtonArray index="Execute" DefaultButtonFace="SubmarineToLevel1"/>
+        <ValidatorArray value="PlacementSubmarineLvl1"/>
+    </CAbilMorph>
+    <CAbilMorph id="SubmarineUpTo2" parent="SubmarineUpToBase" morphUnit="SubmarineLvl2">
+        <CmdButtonArray index="Execute" DefaultButtonFace="SubmarineToLevel2"/>
+        <ValidatorArray value="PlacementSubmarineLvl2"/>
+    </CAbilMorph>
+    <CAbilMorph id="SubmarineUpTo3" parent="SubmarineUpToBase" morphUnit="SubmarineLvl3">
+        <CmdButtonArray index="Execute" DefaultButtonFace="SubmarineToLevel3"/>
+    </CAbilMorph>
+    <CAbilMorph id="SubmarineUpTo4" parent="SubmarineUpToBase" morphUnit="SubmarineLvl4">
+        <CmdButtonArray index="Execute" DefaultButtonFace="SubmarineToLevel4"/>
+    </CAbilMorph>
+</Catalog>

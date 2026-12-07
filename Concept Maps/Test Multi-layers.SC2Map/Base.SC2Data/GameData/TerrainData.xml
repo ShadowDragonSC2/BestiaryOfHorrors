@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CTerrain id="HybridLabOuter">
+        <BlendTextures index="1" value="Elsecaro3"/>
+        <BlendTextures index="4" value="Elsecaro1"/>
+    </CTerrain>
+</Catalog>

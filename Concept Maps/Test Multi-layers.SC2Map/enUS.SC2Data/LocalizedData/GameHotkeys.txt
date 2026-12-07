@@ -1,0 +1,2 @@
+﻿Button/Hotkey/SubmarineToLevel1=Q
+Button/Hotkey/SubmarineToLevel2=W

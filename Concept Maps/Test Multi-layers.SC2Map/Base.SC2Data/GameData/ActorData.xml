@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorModel id="BlockerLayerEditorHelper1">
+        <Host Subject="_EditorHelper"/>
+        <HostSiteOps Ops="SOpBasicScopeFollow"/>
+        <Inherits index="Scale" value="1"/>
+        <Scale value="2.500000,2.500000,4.000000"/>
+        <Model value="BlockerLayerEditorHelper"/>
+    </CActorModel>
+    <CActorModel id="BlockerLayerEditorHelper2">
+        <Host Subject="_EditorHelper"/>
+        <HostSiteOps Ops="SOpBasicScopeFollow"/>
+        <Inherits index="Scale" value="1"/>
+        <Scale value="4.500000,4.500000,4.000000"/>
+        <Model value="BlockerLayerEditorHelper"/>
+    </CActorModel>
+    <CActorModel id="BlockerLayerEditorHelper3">
+        <Host Subject="_EditorHelper"/>
+        <HostSiteOps Ops="SOpBasicScopeFollow"/>
+        <Inherits index="Scale" value="1"/>
+        <Scale value="6.500000,6.500000,4.000000"/>
+        <Model value="BlockerLayerEditorHelper"/>
+    </CActorModel>
+    <CActorUnit id="BLOCKERFlyerLayer" parent="GenericUnitMinimal" unitName="BLOCKERFlyerLayer1">
+        <On Terms="UnitBirth.BLOCKERFlyerLayer2" Send="Create"/>
+        <On Terms="UnitBirth.BLOCKERFlyerLayer3" Send="Create"/>
+        <On Terms="UnitBirth.BLOCKERFlyerLayer4" Send="Create"/>
+        <On Terms="UnitBirth.*.EditorPlaced" Send="Create BlockerLayerEditorHelper1"/>
+        <On Terms="UnitBirth.*.EditorPlacementCursor" Send="Create BlockerLayerEditorHelper1"/>
+        <Model value="BLOCKERFlyerLayer"/>
+        <BuildModel value="BLOCKERFlyerLayer"/>
+        <PlacementModel value="BLOCKERFlyerLayer"/>
+        <HighlightTooltip value="Unit/Name/Bogus"/>
+        <VisibleOpacity value="0.300000"/>
+        <Scale value="2.000000,2.000000,1.000000"/>
+    </CActorUnit>
+    <CActorUnit id="BLOCKERFlyerLayerRadius2" parent="GenericUnitMinimal" unitName="BLOCKERFlyerLayer1Radius2">
+        <On Terms="UnitBirth.BLOCKERFlyerLayer2Radius2" Send="Create"/>
+        <On Terms="UnitBirth.BLOCKERFlyerLayer3Radius2" Send="Create"/>
+        <On Terms="UnitBirth.*.EditorPlaced" Send="Create BlockerLayerEditorHelper2"/>
+        <On Terms="UnitBirth.*.EditorPlacementCursor" Send="Create BlockerLayerEditorHelper2"/>
+        <Model value="BLOCKERFlyerLayer"/>
+        <BuildModel value="BLOCKERFlyerLayer"/>
+        <PlacementModel value="BLOCKERFlyerLayer"/>
+        <HighlightTooltip value="Unit/Name/Bogus"/>
+        <VisibleOpacity value="0.300000"/>
+        <Scale value="4.000000,4.000000,1.000000"/>
+    </CActorUnit>
+    <CActorUnit id="BLOCKERFlyerLayerRadius3" parent="GenericUnitMinimal" unitName="BLOCKERFlyerLayer1Radius3">
+        <On Terms="UnitBirth.BLOCKERFlyerLayer2Radius3" Send="Create"/>
+        <On Terms="UnitBirth.BLOCKERFlyerLayer3Radius3" Send="Create"/>
+        <On Terms="UnitBirth.*.EditorPlaced" Send="Create BlockerLayerEditorHelper3"/>
+        <On Terms="UnitBirth.*.EditorPlacementCursor" Send="Create BlockerLayerEditorHelper3"/>
+        <Model value="BLOCKERFlyerLayer"/>
+        <BuildModel value="BLOCKERFlyerLayer"/>
+        <PlacementModel value="BLOCKERFlyerLayer"/>
+        <HighlightTooltip value="Unit/Name/Bogus"/>
+        <VisibleOpacity value="0.300000"/>
+        <Scale value="6.000000,6.000000,1.000000"/>
+    </CActorUnit>
+    <CActorSiteRocker id="SubmarineChangeLevel">
+        <On Terms="ActorCreation" Target="::Main" Send="RefSetFromMsg ::Host ::Sender"/>
+        <On Terms="AbilMorph.SubmarineUpTo1.Start" Send="Create"/>
+        <On Terms="AbilMorph.SubmarineUpTo1.Finish" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Transition Out 1.000000"/>
+        <Elevation value="0.300000"/>
+        <ElevationPeriod value="2.000000"/>
+        <Pitch value="-24.994"/>
+        <PitchPeriod value="3.000000"/>
+        <Roll value="-24.994"/>
+        <RollPeriod value="3.000000"/>
+    </CActorSiteRocker>
+    <CActorSiteRocker id="SubmarineChangeLevelUp">
+        <On Terms="ActorCreation" Target="::Main" Send="RefSetFromMsg ::Host ::Sender"/>
+        <On Terms="AbilMorph.SubmarineUpTo2.Start" Send="Create"/>
+        <On Terms="AbilMorph.SubmarineUpTo2.Finish" Send="Destroy"/>
+        <On Terms="ActorCreation" Send="Transition Out 1.000000"/>
+        <Elevation value="0.300000"/>
+        <ElevationPeriod value="2.000000"/>
+        <Pitch value="24.994"/>
+        <PitchPeriod value="3.000000"/>
+        <Roll value="24.994"/>
+        <RollPeriod value="3.000000"/>
+    </CActorSiteRocker>
+    <CActorUnit id="SubmarineLvl1" parent="GenericUnitStandard" unitName="SubmarineLvl1">
+        <On Terms="UnitBirth.SubmarineLvl2" Send="Create"/>
+        <DeathArray index="Normal" ModelLink="SubmarineLvl1@Death" SoundLink="SubmarineLvl1@Death" VoiceLink="SubmarineLvl1@Death"/>
+        <PortraitModel value="SubmarineLvl1@Portrait"/>
+        <HeroIcon value=""/>
+        <HighlightTooltip value="Unit/Name/Bogus"/>
+        <SoundArray index="Birth" value="SubmarineLvl1@Birth"/>
+        <SoundArray index="Ready" value="SubmarineLvl1@Ready"/>
+        <SoundArray index="Help" value="SubmarineLvl1@Help"/>
+        <SoundArray index="What" value="SubmarineLvl1@What"/>
+        <SoundArray index="Yes" value="SubmarineLvl1@Yes"/>
+        <SoundArray index="Attack" value="SubmarineLvl1@Attack"/>
+        <SoundArray index="Pissed" value="SubmarineLvl1@Pissed"/>
+        <SoundArray index="Movement" value="SubmarineLvl1@Movement"/>
+        <SoundArray index="Turning" value="SubmarineLvl1@Turning"/>
+        <SoundArray index="Board" value="SubmarineLvl1@Board"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-vulture.dds"/>
+        <HostSiteOps Ops="SOpBankerBanshee"/>
+    </CActorUnit>
+</Catalog>

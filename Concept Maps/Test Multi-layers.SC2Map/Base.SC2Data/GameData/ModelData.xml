@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CModel id="BlockerLayerEditorHelper" parent="UI">
+        <Model value="Assets\Doodads\Shapes\ShapeCylinder\ShapeCylinder.m3"/>
+        <ScaleMax value="0.800000,0.800000,0.500000"/>
+        <ScaleMin value="0.800000,0.800000,0.500000"/>
+    </CModel>
+    <CModel id="BLOCKERFlyerLayer" parent="Unit">
+        <Model value="Assets\Units\Test\InvisibleUnit\InvisibleUnit.m3"/>
+    </CModel>
+    <CModel id="SubmarineLvl1" parent="Unit">
+        <Model value="Assets\Doodads\ColonistVehicle\ColonistVehicle_02.m3"/>
+        <Radius value="0.750000"/>
+        <SelectionRadius value="0.750000"/>
+        <ShadowRadius value="0.750000"/>
+    </CModel>
+    <CModel id="SubmarineLvl1@Death" parent="UnitDeath">
+        <Model value="Assets\Units\Terran\ColonistVehiclePhysicsDeath\ColonistVehiclePhysicsDeath_02.m3"/>
+    </CModel>
+    <CModel id="SubmarineLvl1@Portrait" parent="Portrait">
+        <Model value="Assets\Portraits\Terran\RavenPortrait\RavenPortrait.m3"/>
+        <Lighting value="RavenPortrait"/>
+    </CModel>
+</Catalog>

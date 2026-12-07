@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CDataCollectionUnit id="SubmarineLvl1">
+        <DataRecord Entry="Unit,SubmarineLvl1"/>
+        <DataRecord Entry="Actor,SubmarineLvl1"/>
+        <DataRecord Entry="Model,SubmarineLvl1"/>
+        <DataRecord Entry="Model,SubmarineLvl1@Death"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Attack"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Death"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Yes"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@What"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Ready"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Pissed"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@DeathVoice"/>
+        <DataRecord Entry="Model,SubmarineLvl1@Portrait"/>
+        <DataRecord Entry="Sound,SubmarineLvl1@Help"/>
+    </CDataCollectionUnit>
+</Catalog>

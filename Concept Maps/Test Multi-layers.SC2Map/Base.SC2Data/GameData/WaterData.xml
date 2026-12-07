@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CWater id="Agria">
+        <State index="0">
+            <Height value="19.000000"/>
+            <Color value="0.094118,0.600000,0.631373,0.278000"/>
+            <ColorFallOff value="0.030000"/>
+            <CausticsFallOff value="3.000000"/>
+            <SpecularScaler value="0.000000"/>
+            <UvRate value="-0.000000,-0.001000,0.000000,0.000000"/>
+            <ReflectionDistortion value="0.000000"/>
+            <RefractionDistortion value="0.020000"/>
+            <MinReflection value="0.100000"/>
+        </State>
+    </CWater>
+    <CWater id="Albion">
+        <State index="0">
+            <Height value="7.750000"/>
+            <Color value="0.427451,0.941177,0.972549,0.225000"/>
+            <ColorFallOff value="0.146000"/>
+            <CausticsFallOff value="0.040000"/>
+            <Specularity value="436.500000"/>
+            <SpecularScaler value="8.000000"/>
+            <UvRate value="-0.000000,-0.001000,0.000000,0.000000"/>
+            <MeshRoughness value="0.309000"/>
+            <TextureRoughness value="0.225000"/>
+            <RefractionDistortion value="0.020000"/>
+            <MinReflection value="0.000000"/>
+        </State>
+    </CWater>
+</Catalog>

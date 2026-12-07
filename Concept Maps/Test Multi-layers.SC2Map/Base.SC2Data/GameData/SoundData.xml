@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CSound id="SubmarineLvl1@Attack" parent="TerranAck">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Death" parent="Death">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@DeathVoice" parent="DeathVoice">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Help" parent="Alert">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Movement" parent="Movement">
+        <EditorCategories value="Race:Terran"/>
+        <AssetArray File="Assets\Sounds\Movement\Submarine@Movement.ogg" FacialGroup=""/>
+        <VolumeRolloffFadeOut/>
+        <VolumeRolloffFadeOut Time="30000" Volume="-96.000000"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Pissed" parent="Pissed">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Ready" parent="Ready">
+        <EditorCategories value="Race:Terr"/>
+    </CSound>
+    <CSound id="SubmarineLvl1@What" parent="TerranAck">
+        <EditorCategories value="Race:Terr"/>
+        <AssetArray File="Assets\Sounds\GeneratorCore_RunSmooth_01.wav" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\GeneratorCore_RunSmooth_02.wav" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\GeneratorCore_RunSmooth_04.wav" FacialGroup=""/>
+    </CSound>
+    <CSound id="SubmarineLvl1@Yes" parent="TerranAck">
+        <EditorCategories value="Race:Terr"/>
+        <AssetArray File="Assets\Sounds\Immortal_Explode_Legs_Mech_01.wav" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Immortal_Explode_Legs_Mech_02.wav" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Immortal_Explode_Legs_Mech_03.wav" FacialGroup=""/>
+        <AssetArray File="Assets\Sounds\Immortal_Explode_Legs_Mech_04.wav" FacialGroup=""/>
+        <Chance value="25"/>
+    </CSound>
+</Catalog>
