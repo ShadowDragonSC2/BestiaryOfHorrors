@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlacedObjects Version="27">
+    <ObjectDoodad Id="275268925" Position="32,10.5,13.9865" Rotation="3.0642" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1964912473" Variation="1" Position="60.5,33.5,11.9997" Scale="1,1,1" Type="SnowRefinery_SnowDrift_Large"/>
+    <ObjectDoodad Id="889801453" Position="34.452,47.3098,0.1804" Rotation="0.7744" Scale="1.1516,0.5083,1.1516" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1574388177" Position="61.7036,21.7827,9.9934" Rotation="5.7326" Scale="1,1,1" Type="SnowRefinery_RockCliffs_Large"/>
+    <ObjectDoodad Id="1885858763" Variation="3" Position="14.478,50.826,15.6613" Rotation="1.4128" Scale="1.8286,1.3627,1.3627" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="464820996" Position="29.94,23.9545,10.0185" Rotation="5.4287" Scale="1.208,1.208,1.208" Type="IceWorldAmbientCrystals" TintColor="140,255,0 1.700000">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="554070521" Position="16.2824,37.0732,12.848" Rotation="0.7744" Scale="1.1516,0.5083,1.1516" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2074099494" Position="42.1105,14.6323,13.9953" Rotation="2.14" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1150202269" Position="16.5,20,12.013" Rotation="3.1975" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="593286255" Variation="1" Position="54.5,109,10.022" Rotation="5.4975" Scale="1.4946,1.4946,1.4946" Type="Korhal_FuelTank">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1954343733" Variation="1" Position="13,32,12.0117" Rotation="0.2285" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1653989637" Position="38.3347,40.7717,3.5292" Rotation="0.7744" Scale="1.9494,1.3061,1.9494" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="173192620" Variation="1" Position="30,15.5,11.9975" Rotation="3.5661" Scale="1,1,1" Type="CliffGlacierCollapsing">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1101846024" Position="42.7663,46.3083,4.3417" Rotation="3.7287" Scale="1.2868,1.2868,1.2868" Type="StarshipIceWorldMinerals" TintColor="0,215,0 2.000000" Pitch="5.9233" Roll="1.0876">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="4664054" Position="16,45.5,12.013" Rotation="1.7868" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1008060195" Position="32.5,15,12.0014" Rotation="2.7653" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="2003171035" Position="11.1848,27.6716,11.69" Rotation="0.7744" Scale="1.1516,0.5083,1.1516" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="264078690" Variation="1" Position="57.3676,23.3054,10.6682" Rotation="5.4697" Scale="1,1,1" Type="SnowRefinery_RockRamps"/>
+    <ObjectDoodad Id="1275723128" Variation="3" Position="11.5861,35.0634,15.6613" Rotation="1.7111" Scale="0.851,0.851,0.851" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2078358756" Position="42.1018,45.1015,4.904" Rotation="0.7744" Scale="1.5578,0.9143,1.5578" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="773835711" Position="40,17.5,12.0397" Rotation="2.6718" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="233573070" Variation="3" Position="41.4321,17.1235,13.958" Rotation="2.8164" Scale="0.8476,0.8476,0.8476" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="566801155" Variation="1" Position="14.2307,45.1855,15.6613" Rotation="1.4125" Scale="1.8286,1.3627,1.3627" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2003706241" Variation="3" Position="14.3103,32.1164,11.9995" Rotation="1.779" Scale="0.8146,0.8146,1.004" Type="CliffGlacierShort">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="636783096" Variation="2" Position="60.5,20,9.9841" Scale="1,1,1" Type="SnowRefinery_SnowDrift">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="628875524" Position="20.5,63,12.4353" Rotation="1.2565" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="491798938" Variation="1" Position="9,29,12.0051" Rotation="1.0642" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="955405713" Variation="2" Position="59.5,17,10.005" Rotation="4.943" Scale="1,1,1" Type="SnowRefinery_SnowDrift"/>
+    <ObjectDoodad Id="1308182101" Position="12.8627,34.681,11.9921" Rotation="1.8671" Scale="1,1,1" Type="CliffGlacierCollapsing">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="489927774" Position="15.6337,18.2702,14.0026" Rotation="3.2177" Scale="0.8046,0.8046,0.8046" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="894387318" Variation="2" Position="18.5246,18.8305,11.991" Rotation="2.041" Scale="1.0314,1.0314,1.0314" Type="CliffGlacierShort"/>
+    <ObjectDoodad Id="878543930" Position="15.5,42.5,11.9904" Rotation="1.297" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1624897763" Variation="2" Position="12.0695,39.4531,15.665" Rotation="1.189" Scale="1.8286,1.3627,1.3627" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1427127240" Variation="3" Position="38.4968,41.0131,0" Rotation="0.2272" Scale="1,1,1" Type="XelNaga_GiantCrystal" TintColor="140,255,0 0.700000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1194222627" Position="50,16.5,11.9931" Rotation="2.0676" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1375804777" Variation="1" Position="9.5,23.5,11.992" Rotation="2.4296" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="38002548" Variation="1" Position="61.957,17.0507,9.048" Rotation="4.5288" Scale="1.5983,1.3527,1.5983" Type="SnowRefinery_RockCliffs_Large">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1103616792" Variation="1" Position="9.4902,31.1533,15.6613" Rotation="0.7534" Scale="1.5253,1.5253,1.5253" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="785062295" Position="22.5,17,12.0012" Rotation="3.1403" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1392120995" Position="45,17.5,12.0144" Rotation="3.747" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="853010479" Position="84.5,68.5,7.9965" Rotation="5.4511" Scale="1,1,1" Type="TRaynor01RadarDish">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1981463212" Variation="4" Position="59.5,87.5,9.9997" Rotation="3.9267" Scale="1,1,1" Type="SnowRefinery_Terran_Pipes"/>
+    <ObjectDoodad Id="1611948909" Position="40,15.5,13.9997" Rotation="3.9396" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="348086318" Variation="1" Position="38.5,17,11.9978" Rotation="3.8872" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1208880832" Variation="1" Position="97.63,48.96,0" Rotation="4.941" Scale="1,1,1" Type="XelNaga_GiantCrystal" TintColor="140,255,0 0.700000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1754168770" Position="14.3027,31.962,13.7031" Rotation="5.3098" Scale="0.8325,0.8325,0.8325" Type="MonlythCrystals" TintColor="140,255,0 2.000000" Pitch="6.1166" Roll="0.5412">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2012700378" Position="10,29.5,13.465" Rotation="5.2463" Scale="1.2868,1.2868,1.2868" Type="StarshipIceWorldMinerals" TintColor="0,215,0 2.000000" Pitch="6.119" Roll="1.356">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1123318686" Position="14,38.5,13.1948" Rotation="5.8046" Scale="1.2868,1.2868,1.2868" Type="StarshipIceWorldMinerals" TintColor="0,215,0 2.000000" Pitch="6.119" Roll="1.356">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="464190570" Position="15,58.5,11.9975" Rotation="1.0925" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1047526194" Position="15,49,12.012" Rotation="1.7817" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="75672622" Variation="1" Position="7.0874,22.548,13.8488" Rotation="2.1782" Scale="1.123,1.123,1.123" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="1438340675" Position="51.5,111.5,10" Rotation="5.4975" Scale="1,1,1" Type="CompoundSewers_FuelingStation">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2070337725" Position="62.3603,19.9831,10.0058" Rotation="4.8527" Scale="1,1,1" Type="SnowRefinery_RockCliffs_Large"/>
+    <ObjectDoodad Id="1180129863" Variation="1" Position="30,24,9.9997" Rotation="2.986" Scale="1.1801,1.1801,1.1801" Type="IceWorldRockLarge"/>
+    <ObjectDoodad Id="886038415" Position="28,12,14.0056" Rotation="2.5512" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="169843026" Position="12.5,22,12.0031" Rotation="2.3752" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="259604065" Variation="1" Position="46.5,13,13.9973" Rotation="3.4953" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="514141392" Position="14,40,12.004" Rotation="0.7885" Scale="1,1,1" Type="CliffGlacierCollapsing">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2044915171" Variation="1" Position="19.9887,14.9243,13.9975" Rotation="2.5566" Scale="0.8542,0.8542,0.8542" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="886956286" Variation="1" Position="50,14,14.004" Rotation="3.1245" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="683884991" Variation="2" Position="104.3698,36.8098,0" Rotation="4.4685" Scale="1,1,1" Type="XelNaga_GiantCrystal" TintColor="140,255,0 0.700000">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="288118357" Variation="3" Position="12.87,17.0871,13.9814" Rotation="2.8842" Scale="1.3908,1.3908,1.3908" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="1994198965" Variation="1" Position="47.5,18,11.9904" Rotation="2.8613" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="365432641" Variation="1" Position="83,70,8.009" Rotation="5.4721" Scale="1,1,1" Type="SnowRefinery_Terran_Antenna">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1622518767" Variation="3" Position="56,28.5,10.0021" Scale="1,1,1" Type="SnowRefinery_SnowDrift"/>
+    <ObjectDoodad Id="1035922866" Variation="3" Position="7.03,26.9082,13.9775" Rotation="0.957" Scale="1.3183,1.3183,1.3183" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="1224845670" Variation="1" Position="23,14.5,13.9973" Rotation="3.361" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1174723083" Position="16,52.5,11.9931" Rotation="1.2004" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1478720141" Variation="3" Position="12,21.5,11.9975" Rotation="6.262" Scale="0.8325,0.8325,0.8325" Type="MonlythCrystals" TintColor="140,255,0 2.000000">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="486294201" Variation="1" Position="14.881,43.3005,15.6828" Rotation="1.0561" Scale="0.851,0.851,0.851" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1011138372" Variation="3" Position="25.903,15.981,13.986" Rotation="2.6804" Scale="0.9831,0.9831,0.9831" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="1053038340" Position="15.5,54,11.986" Rotation="2.4655" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1369147920" Variation="3" Position="18.0656,16.8962,13.9946" Rotation="2.4663" Scale="1.2687,1.2687,1.2687" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="2119029252" Position="39.3305,48.7956,8.1865" Rotation="0.7744" Scale="1.1516,0.5083,1.1516" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="947474357" Variation="1" Position="51,107,9.9997" Rotation="2.356" Scale="1.1682,1.1682,1.1682" Type="SnowRefinery_Terran_SnowSplats"/>
+    <ObjectDoodad Id="447875786" Variation="2" Position="12.232,32.8276,15.6452" Rotation="1.339" Scale="0.851,0.851,0.851" Type="CliffGlacierTall">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="681865953" Variation="1" Position="39.5297,49.18,8.0095" Rotation="3.8374" Scale="1,1,1" Type="StarshipIceWorldIceSamples" TintColor="140,255,0">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="2010451559" Position="61,15,10.0573" Rotation="3.719" Scale="1,1,1" Type="SnowRefinery_RockCliffs_Large">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1546751698" Variation="4" Position="50.4067,111.4953,9.8574" Rotation="5.4975" Scale="1,1,1" Type="Tarsonis_Building_Decor">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="672125938" Variation="1" Position="18.5,61.5,11.9956" Rotation="0.342" Scale="1,1,1" Type="CliffGlacierCollapsing"/>
+    <ObjectDoodad Id="1061365983" Position="119,51.5,-0.0002" Rotation="5.5495" Scale="1,1,1" Type="SnowRefinery_Mountain"/>
+    <ObjectDoodad Id="71143726" Position="29.9687,37.9921,4.8764" Rotation="0.7744" Scale="1.9494,1.3061,1.9494" Type="LightOmniGreenLarge">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1613198342" Variation="2" Position="34.5192,47.6376,0" Rotation="5.7395" Scale="1,1,1" Type="StarshipIceWorldIceSamples" TintColor="140,255,0">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1572110773" Position="109.5,68,-0.0002" Scale="1,1,1" Type="SnowRefinery_Mountain">
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1500562287" Variation="2" Position="9.6823,19.7053,13.9997" Rotation="2.3076" Scale="1.0795,1.0795,1.0795" Type="CliffGlacierTall"/>
+    <ObjectDoodad Id="767277471" Position="28.9436,38.5888,6.3967" Rotation="5.6652" Scale="1.2868,1.2868,1.2868" Type="StarshipIceWorldMinerals" TintColor="0,215,0 2.000000" Pitch="6.119" Roll="1.356">
+        <Flag Index="HeightOffset" Value="1"/>
+        <Flag Index="HeightAbsolute" Value="1"/>
+    </ObjectDoodad>
+    <ObjectDoodad Id="1501326059" Variation="1" Position="80.5,78.5,7.982" Rotation="4.4382" Scale="1,1,1" Type="SnowRefinery_Terran_WindSock"/>
+    <ObjectDoodad Id="392280525" Position="56.5,29.5,9.8193" Rotation="4.6748" Scale="1,1,1" Type="SnowRefinery_RockCliffs_Large">
+        <Flag Index="HeightOffset" Value="1"/>
+    </ObjectDoodad>
+    <ObjectPoint Id="154938239" Position="54.5,90.5,0" Scale="1,1,1" Type="Normal" Name="Show Door In Bunker" Color="0,0,0,0"/>
+    <ObjectUnit Id="679877900" Position="82.5,67.5,0" Rotation="3.35" Scale="1,1,1" Name="Канистра с хлором" UnitType="TerrazineCanister"/>
+    <ObjectUnit Id="979785360" Position="44.5,106,0" Rotation="5.317" Scale="1,1,1" UnitType="Vassel" Player="1"/>
+    <ObjectUnit Id="1140775963" Position="57,93,0" Rotation="5.4975" Scale="1,1,1" UnitType="HybridSecurityWallLeft">
+        <Flag Index="ForcePlacement" Value="1"/>
+    </ObjectUnit>
+</PlacedObjects>

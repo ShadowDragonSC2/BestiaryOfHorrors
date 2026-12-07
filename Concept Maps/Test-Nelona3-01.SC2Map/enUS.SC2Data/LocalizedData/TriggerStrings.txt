@@ -1,0 +1,2 @@
+﻿Trigger/Name/73BE159E=Melee Initialization
+Trigger/Name/E24DF535=Drop Canister

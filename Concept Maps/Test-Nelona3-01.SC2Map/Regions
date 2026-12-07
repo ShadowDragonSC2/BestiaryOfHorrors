@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Regions>
+    <region id="1">
+        <name value="Drop Canister"/>
+        <shape type="circle">
+            <center value="50.0004,111.001"/>
+            <radius value="2.0622"/>
+        </shape>
+    </region>
+</Regions>

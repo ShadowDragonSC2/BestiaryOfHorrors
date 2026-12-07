@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CTerrain id="Nelona3" parent="SnowRefinery">
+        <Name value="Terrain/Name/Nelona3"/>
+        <CliffSets value="IceWorldCliff1"/>
+        <FogDensity value="0.150000"/>
+        <FogFalloff value="0.165000"/>
+        <FogStartingHeight value="2.000000"/>
+    </CTerrain>
+</Catalog>

@@ -1,0 +1,84 @@
+//==================================================================================================
+// 
+// Generated Map Script
+// 
+// Name:   ???????????? - 3
+// 
+//==================================================================================================
+include "TriggerLibs/NativeLib"
+include "TriggerLibs/VoidCampaignMissionLib"
+include "Lib1C156DFE"
+
+//--------------------------------------------------------------------------------------------------
+// Library Initialization
+//--------------------------------------------------------------------------------------------------
+void InitLibs () {
+    libNtve_InitLib();
+    libVCMI_InitLib();
+    lib1C156DFE_InitLib();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger Variables
+//--------------------------------------------------------------------------------------------------
+trigger gt_MeleeInitialization;
+trigger gt_DropCanister;
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Melee Initialization
+//--------------------------------------------------------------------------------------------------
+bool gt_MeleeInitialization_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    CameraPan(lib1C156DFE_gv_p1_USER, UnitGetPosition(UnitFromId(979785360)), 0.0, -1, 10.0, false);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_MeleeInitialization_Init () {
+    gt_MeleeInitialization = TriggerCreate("gt_MeleeInitialization_Func");
+    TriggerAddEventMapInit(gt_MeleeInitialization);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Drop Canister
+//--------------------------------------------------------------------------------------------------
+bool gt_DropCanister_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    libVCMI_gf_DisplayCampaignMessage(PlayerGroupAll(), libVCMI_ge_CampaignMessageType_Hint, StringExternal("Param/Value/27557844"), libVCMI_ge_CampaignMessageFormatNotFormat_FormatMessage);
+    Wait(2.0, c_timeGame);
+    lib1C156DFE_gf_ShowPointWithAlert(PointFromId(154938239), true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_DropCanister_Init () {
+    gt_DropCanister = TriggerCreate("gt_DropCanister_Func");
+    TriggerAddEventUnitRegion(gt_DropCanister, UnitRefFromUnit(UnitFromId(979785360)), RegionFromId(1), true);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger Initialization
+//--------------------------------------------------------------------------------------------------
+void InitTriggers () {
+    gt_MeleeInitialization_Init();
+    gt_DropCanister_Init();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Map Initialization
+//--------------------------------------------------------------------------------------------------
+void InitMap () {
+    InitLibs();
+    InitTriggers();
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Preload>
+<Actor id="SYSTEM_ActorConfig"/>
+<Actor id="LightOmniGreenLarge"/>
+<Actor id="CliffGlacierCollapsing" Variations="0,1"/>
+<Actor id="CliffGlacierShort" Variations="2,3"/>
+<Actor id="CliffGlacierTall" Variations="0,1,2,3"/>
+<Actor id="CompoundSewers_FuelingStation" Variations="0"/>
+<Actor id="IceWorldAmbientCrystals" Variations="0"/>
+<Actor id="IceWorldRockLarge" Variations="1"/>
+<Actor id="Korhal_FuelTank" Variations="1"/>
+<Actor id="SnowRefinery_Mountain"/>
+<Actor id="SnowRefinery_RockCliffs_Large" Variations="0,1"/>
+<Actor id="SnowRefinery_RockRamps" Variations="1"/>
+<Actor id="SnowRefinery_SnowDrift" Variations="2,3"/>
+<Actor id="SnowRefinery_SnowDrift_Large" Variations="1"/>
+<Actor id="SnowRefinery_Terran_Antenna" Variations="1"/>
+<Actor id="SnowRefinery_Terran_Pipes" Variations="4"/>
+<Actor id="SnowRefinery_Terran_SnowSplats" Variations="1"/>
+<Actor id="SnowRefinery_Terran_WindSock" Variations="1"/>
+<Actor id="StarshipIceWorldIceSamples" Variations="1,2"/>
+<Actor id="StarshipIceWorldMinerals" Variations="0"/>
+<Actor id="Tarsonis_Building_Decor" Variations="4"/>
+<Actor id="XelNaga_GiantCrystal" Variations="1,2,3"/>
+<Actor id="MonlythCrystals" Variations="0,3"/>
+<Actor id="TRaynor01RadarDish"/>
+<Terrain id="Nelona3"/>
+<Unit id="TerrazineCanister"/>
+<Unit id="HybridSecurityWallLeft"/>
+<Unit id="Vassel"/>
+</Preload>

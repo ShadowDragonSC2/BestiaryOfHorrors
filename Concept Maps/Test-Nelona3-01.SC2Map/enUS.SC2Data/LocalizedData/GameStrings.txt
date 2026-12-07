@@ -1,0 +1,6 @@
+﻿DocInfo/Name=Нелона - 3
+MapInfo/Player00/Name=Neutral
+MapInfo/Player01/Name=Player 1
+MapInfo/Player02/Name=Hostile
+Param/Value/27557844=Баки заправлены хлором.
+Terrain/Name/Nelona3=Nelona - 3
