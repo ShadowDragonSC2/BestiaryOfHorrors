@@ -24,6 +24,8 @@ Button/Tooltip/StormElemental_Explode=Штормовой элементаль к
 Button/Tooltip/Vassel=Спецагент.</n>В прошлом был "Призраком" доминиона.
 Button/Tooltip/Vassel_BleedingBullets=После каждого выстрела атакуемая цель кровоточит в течение <d time="[d ref='Behavior,Vassel_BleedingBullets@Target,Duration'/]"/> получая по <d ref="Effect,Vassel_BleedingBullets@Damage,Amount" precision="1"/> урона.
 Button/Tooltip/Vassel_Grenade=Наносит взрывной урон по области в размере <c val="#ColorLightGoldGradient"><d ref="Effect,Vassel_Grenade@Damage,Amount"/></c> ед.
+ConversationState/CampaignStates/Ship_Is_Access=Корабль доступен
+ConversationState/CampaignStates/Ship_Is_Open=Корабль открыт
 DataCollection/Name/Crystalisk_Symbionte=Симбионт
 DataCollection/Name/Gargantua_Jump=Прыжок
 DataCollection/Name/Vassel_BleedingBullets=Bleeding Bullets
@@ -57,6 +59,7 @@ Location/Name/Kaldera=Кальдера
 Location/Name/Nelona3=Нелона 3
 Location/Name/Silan3=Силан 3
 Location/Name/Verdona=Вердона
+Map/Name/Kaldera_Mission01=Миссия
 Race/Name/Beasts=Beasts
 Unit/Category/Terr=Персонажи терранов
 Unit/Name/Crystalisk=Кристаллиск

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CConversationState id="CampaignStates">
+        <Indices Id="Ship_Is_Open" Name="ConversationState/CampaignStates/Ship_Is_Open"/>
+        <Indices Id="Ship_Is_Access" Name="ConversationState/CampaignStates/Ship_Is_Access"/>
+    </CConversationState>
+</Catalog>

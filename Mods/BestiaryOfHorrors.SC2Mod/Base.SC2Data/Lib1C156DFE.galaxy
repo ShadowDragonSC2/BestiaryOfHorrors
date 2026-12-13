@@ -23,10 +23,37 @@ void lib1C156DFE_InitVariables () {
     lib1C156DFE_InitVariables_completed = true;
 
     lib1C156DFE_gv_pAN_DURATION = 2.0;
+    lib1C156DFE_gv_sAVE_PROGRESS_SECTION = "CampaignProgress";
 }
 
 // Presets
 // Functions
+void lib1C156DFE_gf_SaveAllBank () {
+    // Automatic Variable Declarations
+    // Implementation
+    BankSave(lib1C156DFE_gv_bank);
+}
+
+void lib1C156DFE_gf_MapLaunch (string lp_map) {
+    // Variable Declarations
+    string lv_file;
+    string lv_location;
+    string lv_finalpath;
+
+    // Automatic Variable Declarations
+    // Variable Initialization
+    lv_file = CatalogFieldValueGet(c_gameCatalogMap, lp_map, "File", c_playerAny);
+    lv_location = (CatalogFieldValueGet(c_gameCatalogMap, lp_map, "Location", c_playerAny));
+    lv_finalpath = "";
+
+    // Implementation
+    lib1C156DFE_gf_SaveAllBank();
+    lv_finalpath = ((lv_location) + "/");
+    lv_finalpath = (lv_finalpath + lv_file);
+    GameSetNextMap(lv_finalpath);
+    GameOver(lib1C156DFE_gv_p1_USER, c_gameOverVictory, false, false);
+}
+
 void lib1C156DFE_gf_CinematicFailure (int lp_player, point lp_panPoint, fixed lp_radiusReveal, text lp_message, fixed lp_afterDuration) {
     // Automatic Variable Declarations
     // Implementation
@@ -154,6 +181,74 @@ bool auto_lib1C156DFE_gf_UnburrowUnit_TriggerFunc (bool testConds, bool runActio
     return true;
 }
 
+// Triggers
+//--------------------------------------------------------------------------------------------------
+// Trigger: Init Campaign
+//--------------------------------------------------------------------------------------------------
+bool lib1C156DFE_gt_InitCampaign_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    BankLoad("BOHCampStates", lib1C156DFE_gv_p1_USER);
+    lib1C156DFE_gv_bank = BankLastCreated();
+    TriggerExecute(lib1C156DFE_gt_LoadConvoStates, true, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void lib1C156DFE_gt_InitCampaign_Init () {
+    lib1C156DFE_gt_InitCampaign = TriggerCreate("lib1C156DFE_gt_InitCampaign_Func");
+    TriggerAddEventMapInit(lib1C156DFE_gt_InitCampaign);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Auto-Save Convo States
+//--------------------------------------------------------------------------------------------------
+bool lib1C156DFE_gt_AutoSaveConvoStates_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    ConversationDataSaveStateValue(EventConversationState(), lib1C156DFE_gv_bank, lib1C156DFE_gv_sAVE_PROGRESS_SECTION);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void lib1C156DFE_gt_AutoSaveConvoStates_Init () {
+    lib1C156DFE_gt_AutoSaveConvoStates = TriggerCreate("lib1C156DFE_gt_AutoSaveConvoStates_Func");
+    TriggerAddEventConversationStateChanged(lib1C156DFE_gt_AutoSaveConvoStates, null);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Load Convo States
+//--------------------------------------------------------------------------------------------------
+bool lib1C156DFE_gt_LoadConvoStates_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    ConversationDataLoadStateValues("CampaignStates", lib1C156DFE_gv_bank, lib1C156DFE_gv_sAVE_PROGRESS_SECTION);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void lib1C156DFE_gt_LoadConvoStates_Init () {
+    lib1C156DFE_gt_LoadConvoStates = TriggerCreate("lib1C156DFE_gt_LoadConvoStates_Func");
+}
+
+void lib1C156DFE_InitTriggers () {
+    lib1C156DFE_gt_InitCampaign_Init();
+    lib1C156DFE_gt_AutoSaveConvoStates_Init();
+    lib1C156DFE_gt_LoadConvoStates_Init();
+}
+
 //--------------------------------------------------------------------------------------------------
 // Library Initialization
 //--------------------------------------------------------------------------------------------------
@@ -168,5 +263,6 @@ void lib1C156DFE_InitLib () {
 
     lib1C156DFE_InitLibraries();
     lib1C156DFE_InitVariables();
+    lib1C156DFE_InitTriggers();
 }
 
