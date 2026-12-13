@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CLight id="SnowRefinery">
+        <ToDInfoArray index="0" Id="SnowRefinery" AmbientColor="0.215686,0.203922,0.325490">
+            <Param index="ColorizationInputLow" value="0.055000"/>
+            <Param index="ColorizationInputHigh" value="0.945000"/>
+            <Param index="ColorizationOutputLow" value="0.115000"/>
+            <Param index="ColorizationOutputHigh" value="0.903000"/>
+            <Param index="ColorizationContrast" value="1.350000"/>
+            <LightRegions index="0">
+                <AmbientColor value="0.003922,0.003922,0.003922"/>
+                <AmbientEnvironmentMultiplier value="0.000000"/>
+                <SpecularColor value="0.003922,0.003922,0.003922"/>
+                <SpecularMultiplier value="0.000000"/>
+                <FogColor value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Key" value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Fill" value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Back" value="0.003922,0.003922,0.003922"/>
+                <DiffuseMultiplier index="Key" value="0.000000"/>
+                <DiffuseMultiplier index="Fill" value="0.000000"/>
+                <DiffuseMultiplier index="Back" value="0.000000"/>
+            </LightRegions>
+            <LightRegions index="1">
+                <UseDefault value="0"/>
+                <AmbientColor value="0.643137,0.850980,0.835294"/>
+                <AmbientEnvironmentMultiplier value="0.000000"/>
+                <SpecularColor value="0.003922,0.003922,0.003922"/>
+                <SpecularMultiplier value="0.000000"/>
+                <FogColor value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Key" value="0.282353,0.325490,0.411765"/>
+                <DiffuseColor index="Fill" value="0.431373,0.490196,0.509804"/>
+                <DiffuseColor index="Back" value="0.003922,0.003922,0.003922"/>
+                <DiffuseMultiplier index="Key" value="0.501000"/>
+                <DiffuseMultiplier index="Fill" value="0.000000"/>
+                <DiffuseMultiplier index="Back" value="0.000000"/>
+            </LightRegions>
+        </ToDInfoArray>
+    </CLight>
+</Catalog>
