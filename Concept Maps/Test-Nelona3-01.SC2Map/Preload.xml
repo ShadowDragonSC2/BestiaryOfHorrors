@@ -3,6 +3,7 @@
 <Actor id="SYSTEM_ActorConfig"/>
 <Actor id="LightOmniGreen"/>
 <Actor id="LightOmniGreenLarge"/>
+<Actor id="LightOmniRedLarge"/>
 <Actor id="CliffGlacierCollapsing" Variations="0,1"/>
 <Actor id="CliffGlacierMedium" Variations="0,1,2,3"/>
 <Actor id="CliffGlacierShort" Variations="0,2,3"/>
@@ -10,11 +11,17 @@
 <Actor id="CliffIcicles" Variations="0,1,2"/>
 <Actor id="CompoundSewers_FenceTall" Variations="2,3"/>
 <Actor id="CompoundSewers_FuelingStation" Variations="0"/>
+<Actor id="DOM_Groundlights" Variations="1"/>
 <Actor id="IceShearedRocks" Variations="3,4,5,6"/>
 <Actor id="IceShearedRocksLargeRefractive" Variations="2"/>
 <Actor id="IceShearedRocksUpright" Variations="6"/>
+<Actor id="IceSpikedWaves"/>
+<Actor id="IceSpikes" Variations="0,1,2"/>
+<Actor id="IceTower" Variations="2"/>
 <Actor id="IceWorldAmbientCrystals" Variations="0"/>
+<Actor id="IceWorldRock" Variations="5,6,9"/>
 <Actor id="IceWorldRockLarge" Variations="1"/>
+<Actor id="JarbanMinor_CableLight"/>
 <Actor id="Korhal_FuelTank" Variations="1"/>
 <Actor id="SnowBase_Fog_Mountain_Upper"/>
 <Actor id="SnowRefinery_FrozenWaterfalls" Variations="1,8,9,11"/>
@@ -34,7 +41,7 @@
 <Actor id="StarshipIceWorldIceSamples" Variations="1,2"/>
 <Actor id="StarshipIceWorldMinerals" Variations="0"/>
 <Actor id="Tarsonis_Building_Decor" Variations="4"/>
-<Actor id="XelNaga_GiantCrystal" Variations="1,2,3"/>
+<Actor id="XelNaga_GiantCrystal" Variations="0,1,2,3"/>
 <Actor id="MonlythCrystals" Variations="0,3"/>
 <Actor id="TRaynor01RadarDish"/>
 <Actor id="TruckDump"/>
