@@ -7,6 +7,7 @@ include "TriggerLibs/natives"
 
 // Constants
 const int lib1C156DFE_gv_p1_USER = 1;
+const string lib1C156DFE_gv_fOLDER_ZERG_VERSION = "Zerged/";
 
 // Variable Declarations
 fixed lib1C156DFE_gv_pAN_DURATION;
@@ -18,6 +19,8 @@ void lib1C156DFE_gf_SaveAllBank ();
 void lib1C156DFE_gf_MapLaunch (string lp_map);
 void lib1C156DFE_gf_CinematicFailure (int lp_player, point lp_panPoint, fixed lp_radiusReveal, text lp_message, fixed lp_afterDuration);
 void lib1C156DFE_gf_CinematicModeTransition (bool lp_onOffOptions, playergroup lp_players, fixed lp_duration);
+string lib1C156DFE_gf_MapUserReference (string lp_map);
+int lib1C156DFE_gf_MapIsInfested (string lp_map);
 void lib1C156DFE_gf_ShowPointWithAlert (point lp_point, bool lp_makePing);
 void lib1C156DFE_gf_SetPanDuration (fixed lp_duration);
 actor lib1C156DFE_gf_CreateUnitSelectCampaign (string lp_unitSelect, point lp_point);

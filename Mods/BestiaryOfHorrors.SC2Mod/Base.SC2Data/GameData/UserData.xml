@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUser id="Missions">
+        <Fields Id="StatusInfested" Type="Int" EditorColumn="1">
+            <Flags index="Modifiable" value="1"/>
+            <Flags index="ConvState" value="1"/>
+        </Fields>
+        <Instances Id="[Default]">
+            <Int Int="-1">
+                <Field Id="StatusInfested"/>
+            </Int>
+        </Instances>
+        <Instances Id="Kaldera01">
+            <Int>
+                <Field Id="StatusInfested"/>
+            </Int>
+        </Instances>
+    </CUser>
+</Catalog>

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Catalog>
-    <CMap id="Kaldera_Mission01">
+    <CMap default="1">
+        <UserReference value="Missions;##id##"/>
+    </CMap>
+    <CMap id="Kaldera01">
         <File value="Mission01.SC2Map"/>
         <Location value="Kaldera"/>
     </CMap>

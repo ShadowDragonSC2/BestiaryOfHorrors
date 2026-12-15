@@ -2,7 +2,7 @@
 <Catalog>
     <CLocation id="Brontar"/>
     <CLocation id="Kaldera">
-        <MissionCategoryArray Map="Kaldera_Mission01"/>
+        <MissionCategoryArray Map="Kaldera01"/>
     </CLocation>
     <CLocation id="Nelona3"/>
     <CLocation id="Verdona"/>

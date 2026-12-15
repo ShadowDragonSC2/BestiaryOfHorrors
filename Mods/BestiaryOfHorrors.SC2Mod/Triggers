@@ -11,6 +11,7 @@
             <Label Type="Label" Library="Ntve" Id="CE915C5A"/>
             <Item Type="Variable" Library="1C156DFE" Id="60C02C1B"/>
             <Item Type="Variable" Library="1C156DFE" Id="9FE13E47"/>
+            <Item Type="Variable" Library="1C156DFE" Id="433F402C"/>
             <Item Type="Category" Library="1C156DFE" Id="547F4D06"/>
         </Element>
         <Element Type="Variable" Id="60C02C1B">
@@ -33,6 +34,17 @@
         </Element>
         <Element Type="Param" Id="BD207D27">
             <Preset Type="PresetValue" Library="1C156DFE" Id="373F5854"/>
+        </Element>
+        <Element Type="Variable" Id="433F402C">
+            <VariableType>
+                <Type Value="string"/>
+                <Constant/>
+            </VariableType>
+            <Value Type="Param" Library="1C156DFE" Id="6008D9EF"/>
+        </Element>
+        <Element Type="Param" Id="6008D9EF">
+            <Value>Zerged/</Value>
+            <ValueType Type="string"/>
         </Element>
         <Element Type="Category" Id="547F4D06">
             <Item Type="Preset" Library="1C156DFE" Id="25BDE7DE"/>
@@ -241,6 +253,7 @@
             <Variable Type="Variable" Library="1C156DFE" Id="B8035918"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="30703C1D"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="2B6266B3"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="831B24B8"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="3A054F7F"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="1F5ECEB8"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="0F1E0581"/>
@@ -384,6 +397,65 @@
             <ParameterDef Type="ParamDef" Library="Ntve" Id="00000213"/>
             <Value>/</Value>
             <ValueType Type="string"/>
+        </Element>
+        <Element Type="FunctionCall" Id="831B24B8">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000137"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="5C497C34"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="BC1DAF65"/>
+        </Element>
+        <Element Type="FunctionCall" Id="5C497C34">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000136"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="00000004"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="D16E6535"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="20D35DA0"/>
+        </Element>
+        <Element Type="Param" Id="D16E6535">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000219"/>
+            <Variable Type="Variable" Library="1C156DFE" Id="B8035918"/>
+        </Element>
+        <Element Type="Param" Id="20D35DA0">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000220"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="48ACB7A8"/>
+        </Element>
+        <Element Type="FunctionCall" Id="48ACB7A8">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000131"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="21F9D1B8"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="A92F3706"/>
+        </Element>
+        <Element Type="Param" Id="21F9D1B8">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000212"/>
+            <Variable Type="Variable" Library="1C156DFE" Id="B8035918"/>
+        </Element>
+        <Element Type="Param" Id="A92F3706">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000213"/>
+            <Variable Type="Variable" Library="1C156DFE" Id="433F402C"/>
+        </Element>
+        <Element Type="FunctionCall" Id="BC1DAF65">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="C439C375"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="00000003"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="CFD86914"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="AE1FC8D2"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="59F406DE"/>
+        </Element>
+        <Element Type="Param" Id="CFD86914">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="ABB380C4"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="58768C4F"/>
+        </Element>
+        <Element Type="FunctionCall" Id="58768C4F">
+            <FunctionDef Type="FunctionDef" Library="1C156DFE" Id="66C11028"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="8491622A"/>
+        </Element>
+        <Element Type="Param" Id="8491622A">
+            <ParameterDef Type="ParamDef" Library="1C156DFE" Id="72A64744"/>
+            <Parameter Type="ParamDef" Library="1C156DFE" Id="C954FC5C"/>
+        </Element>
+        <Element Type="Param" Id="AE1FC8D2">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="51567265"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="1E7A4625"/>
+        </Element>
+        <Element Type="Param" Id="59F406DE">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="4A15EC5F"/>
+            <Preset Type="PresetValue" Library="1C156DFE" Id="7D871C6D"/>
         </Element>
         <Element Type="FunctionCall" Id="3A054F7F">
             <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000136"/>
@@ -882,31 +954,9 @@
         </Element>
         <Element Type="FunctionCall" Id="35E717D5">
             <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000137"/>
-            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="40108AB7"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="6CCC4DC2"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="CC5282F3"/>
             <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="BBB871C8"/>
-        </Element>
-        <Element Type="FunctionCall" Id="40108AB7">
-            <Disabled/>
-            <FunctionDef Type="FunctionDef" Library="Ntve" Id="E92E544E"/>
-            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="00000005"/>
-            <Parameter Type="Param" Library="1C156DFE" Id="FBED686C"/>
-            <Parameter Type="Param" Library="1C156DFE" Id="0BE883CA"/>
-            <Parameter Type="Param" Library="1C156DFE" Id="85417FD3"/>
-        </Element>
-        <Element Type="Param" Id="FBED686C">
-            <ParameterDef Type="ParamDef" Library="Ntve" Id="C016C6E2"/>
-            <Parameter Type="ParamDef" Library="1C156DFE" Id="351D9649"/>
-        </Element>
-        <Element Type="Param" Id="0BE883CA">
-            <ParameterDef Type="ParamDef" Library="Ntve" Id="8F9FC828"/>
-            <Parameter Type="ParamDef" Library="1C156DFE" Id="0E6D0493"/>
-        </Element>
-        <Element Type="Param" Id="85417FD3">
-            <ParameterDef Type="ParamDef" Library="Ntve" Id="5755FC77"/>
-            <Value>0.0</Value>
-            <ValueType Type="fixed"/>
         </Element>
         <Element Type="FunctionCall" Id="6CCC4DC2">
             <FunctionDef Type="FunctionDef" Library="Ntve" Id="8EDD3557"/>
@@ -999,8 +1049,190 @@
         </Element>
         <Element Type="Category" Id="812C1FCE">
             <Label Type="Label" Library="Ntve" Id="00000009"/>
+            <Item Type="FunctionDef" Library="1C156DFE" Id="061C0678"/>
+            <Item Type="FunctionDef" Library="1C156DFE" Id="66C11028"/>
             <Item Type="FunctionDef" Library="1C156DFE" Id="448BF2B2"/>
             <Item Type="FunctionDef" Library="1C156DFE" Id="1F7A228C"/>
+            <Item Type="Preset" Library="1C156DFE" Id="04246C72"/>
+        </Element>
+        <Element Type="FunctionDef" Id="061C0678">
+            <Identifier>MapUserReference</Identifier>
+            <FlagCall/>
+            <ReturnType>
+                <Type Value="userinstance"/>
+                <TypeElement Type="ParamDef" Library="1C156DFE" Id="B51EDFFB"/>
+                <UserType Value="Missions"/>
+            </ReturnType>
+            <Parameter Type="ParamDef" Library="1C156DFE" Id="B51EDFFB"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="47C7ECB0"/>
+        </Element>
+        <Element Type="ParamDef" Id="B51EDFFB">
+            <ParameterType>
+                <Type Value="gamelink"/>
+                <GameType Value="Map"/>
+            </ParameterType>
+            <ParamFlagPreload/>
+            <Default Type="Param" Library="1C156DFE" Id="8A3C5965"/>
+        </Element>
+        <Element Type="Param" Id="8A3C5965">
+            <Preset Type="PresetValue" Library="Ntve" Id="C9DCA6C0"/>
+        </Element>
+        <Element Type="FunctionCall" Id="47C7ECB0">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000097"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="7238444E"/>
+        </Element>
+        <Element Type="Param" Id="7238444E">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000488"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="FEF0A62A"/>
+        </Element>
+        <Element Type="FunctionCall" Id="FEF0A62A">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="F7B7A945"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="DB161C92"/>
+        </Element>
+        <Element Type="Param" Id="DB161C92">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="BBB55233"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="34FA637F"/>
+        </Element>
+        <Element Type="FunctionCall" Id="34FA637F">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000383"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="829B5B28"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="DF22E511"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="B863C043"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="ECA0E31B"/>
+        </Element>
+        <Element Type="Param" Id="829B5B28">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000750"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="2999701E"/>
+        </Element>
+        <Element Type="Param" Id="DF22E511">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000747"/>
+            <Preset Type="PresetValue" Library="Ntve" Id="8B76F255"/>
+        </Element>
+        <Element Type="Param" Id="B863C043">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000748"/>
+            <Parameter Type="ParamDef" Library="1C156DFE" Id="B51EDFFB"/>
+        </Element>
+        <Element Type="Param" Id="ECA0E31B">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000749"/>
+            <Value>UserReference</Value>
+            <ValueType Type="catalogfieldpath"/>
+            <ValueContext Value="CMap"/>
+        </Element>
+        <Element Type="FunctionDef" Id="66C11028">
+            <FlagCall/>
+            <ReturnType>
+                <Type Value="preset"/>
+                <TypeElement Type="Preset" Library="1C156DFE" Id="04246C72"/>
+            </ReturnType>
+            <Parameter Type="ParamDef" Library="1C156DFE" Id="72A64744"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="F3F530F0"/>
+        </Element>
+        <Element Type="ParamDef" Id="72A64744">
+            <ParameterType>
+                <Type Value="gamelink"/>
+                <GameType Value="Map"/>
+            </ParameterType>
+            <ParamFlagPreload/>
+            <Default Type="Param" Library="1C156DFE" Id="5F80E0EE"/>
+        </Element>
+        <Element Type="Param" Id="5F80E0EE">
+            <Preset Type="PresetValue" Library="Ntve" Id="C9DCA6C0"/>
+        </Element>
+        <Element Type="FunctionCall" Id="F3F530F0">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="91C49196"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="110DD9CA"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="0348783D"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="8A693F8A"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="20DA83FD"/>
+        </Element>
+        <Element Type="Param" Id="110DD9CA">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="B4ACF12A"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="1A9660F5"/>
+        </Element>
+        <Element Type="FunctionCall" Id="1A9660F5">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="1B79DE77"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="1218A8C7"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="1F773AFF"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="C0254F56"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="8AA87F3A"/>
+        </Element>
+        <Element Type="Param" Id="1218A8C7">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="ECEA677C"/>
+            <Value>1</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="Param" Id="1F773AFF">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="A65030BE"/>
+            <Value>Missions</Value>
+            <ValueType Type="gamelink"/>
+            <ValueGameType Type="User"/>
+        </Element>
+        <Element Type="Param" Id="C0254F56">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="F33ACFAA"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="F1395FC6"/>
+        </Element>
+        <Element Type="FunctionCall" Id="F1395FC6">
+            <FunctionDef Type="FunctionDef" Library="1C156DFE" Id="061C0678"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="4F2F8D65"/>
+        </Element>
+        <Element Type="Param" Id="4F2F8D65">
+            <ParameterDef Type="ParamDef" Library="1C156DFE" Id="B51EDFFB"/>
+            <Parameter Type="ParamDef" Library="1C156DFE" Id="72A64744"/>
+        </Element>
+        <Element Type="Param" Id="8AA87F3A">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="344B79F1"/>
+            <Value>StatusInfested</Value>
+            <ValueType Type="userfield"/>
+            <ValueContext Value="Missions"/>
+        </Element>
+        <Element Type="FunctionCall" Id="0348783D">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000097"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="3E7C4C40"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="089E731A"/>
+        </Element>
+        <Element Type="Param" Id="089E731A">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000488"/>
+            <Preset Type="PresetValue" Library="1C156DFE" Id="0C4BFB02"/>
+        </Element>
+        <Element Type="FunctionCall" Id="8A693F8A">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="3A1227AB"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="AD43BC93"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="28881D74"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="E4904FF6"/>
+        </Element>
+        <Element Type="Param" Id="28881D74">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="9A8F1093"/>
+            <Value>1</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="FunctionCall" Id="E4904FF6">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000097"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="363CE97C"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="C29B5914"/>
+        </Element>
+        <Element Type="Param" Id="C29B5914">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000488"/>
+            <Preset Type="PresetValue" Library="1C156DFE" Id="7D871C6D"/>
+        </Element>
+        <Element Type="FunctionCall" Id="20DA83FD">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="3A1227AB"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="AD43BC93"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="35A3511E"/>
+            <FunctionCall Type="FunctionCall" Library="1C156DFE" Id="76ACDF46"/>
+        </Element>
+        <Element Type="Param" Id="35A3511E">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="9A8F1093"/>
+            <Value>2</Value>
+            <ValueType Type="int"/>
+        </Element>
+        <Element Type="FunctionCall" Id="76ACDF46">
+            <FunctionDef Type="FunctionDef" Library="Ntve" Id="00000097"/>
+            <SubFunctionType Type="SubFuncType" Library="Ntve" Id="363CE97C"/>
+            <Parameter Type="Param" Library="1C156DFE" Id="4C0AB588"/>
+        </Element>
+        <Element Type="Param" Id="4C0AB588">
+            <ParameterDef Type="ParamDef" Library="Ntve" Id="00000488"/>
+            <Preset Type="PresetValue" Library="1C156DFE" Id="CE20062B"/>
         </Element>
         <Element Type="FunctionDef" Id="448BF2B2">
             <Label Type="Label" Library="Ntve" Id="00000009"/>
@@ -1280,6 +1512,26 @@
         <Element Type="Param" Id="C8DE3CDD">
             <ParameterDef Type="ParamDef" Library="Ntve" Id="00000220"/>
             <Parameter Type="ParamDef" Library="1C156DFE" Id="0492351D"/>
+        </Element>
+        <Element Type="Preset" Id="04246C72">
+            <PresetCustom/>
+            <BaseType Value="int"/>
+            <PresetGenConstVar/>
+            <Item Type="PresetValue" Library="1C156DFE" Id="0C4BFB02"/>
+            <Item Type="PresetValue" Library="1C156DFE" Id="CE20062B"/>
+            <Item Type="PresetValue" Library="1C156DFE" Id="7D871C6D"/>
+        </Element>
+        <Element Type="PresetValue" Id="0C4BFB02">
+            <Identifier>None</Identifier>
+            <Value>-1</Value>
+        </Element>
+        <Element Type="PresetValue" Id="CE20062B">
+            <Identifier>Normal</Identifier>
+            <Value>0</Value>
+        </Element>
+        <Element Type="PresetValue" Id="7D871C6D">
+            <Identifier>Infested</Identifier>
+            <Value>1</Value>
         </Element>
         <Element Type="Category" Id="FCC71E54">
             <Label Type="Label" Library="Ntve" Id="5D218339"/>
