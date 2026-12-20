@@ -7,4 +7,44 @@
             <radius value="2.0622"/>
         </shape>
     </region>
+    <region id="2">
+        <name value="Auto-Revel 01"/>
+        <color value="255,0,0,0"/>
+        <invisible/>
+        <shape type="circle">
+            <center value="90.8371,73.4814"/>
+            <radius value="16.454"/>
+        </shape>
+        <shape type="circle">
+            <center value="91.902,87.6174"/>
+            <radius value="9.0278"/>
+        </shape>
+        <shape type="circle">
+            <center value="98.804,58.243"/>
+            <radius value="9.5903"/>
+        </shape>
+    </region>
+    <region id="3">
+        <name value="UI - Gas Panel"/>
+        <shape type="diamond">
+            <center value="60.8571,96.829"/>
+            <width value="6.1"/>
+            <height value="9.8596"/>
+        </shape>
+    </region>
+    <region id="4">
+        <name value="Lock Region"/>
+        <shape type="diamond">
+            <center value="56.5,92.25"/>
+            <width value="4.5957"/>
+            <height value="3.8886"/>
+        </shape>
+    </region>
+    <region id="5">
+        <name value="Destroyed Ice Floor"/>
+        <shape type="circle">
+            <center value="51.0002,57.0002"/>
+            <radius value="8.4997"/>
+        </shape>
+    </region>
 </Regions>

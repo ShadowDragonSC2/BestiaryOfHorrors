@@ -1,0 +1,1 @@
+UI/Missions/Nelona01_GasPanel=Assets\Textures\ui_mercenary_mercbuttonframe.dds

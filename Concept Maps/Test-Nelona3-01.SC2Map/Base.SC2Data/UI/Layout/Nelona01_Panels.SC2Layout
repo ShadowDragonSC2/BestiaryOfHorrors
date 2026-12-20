@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Desc>
+
+    <Constant name="GasPanel_ActivatingStatus" val="255,255,0"/>
+    <Constant name="GasPanel_ActiveStatus" val="0,255,0"/>
+    <Constant name="GasPanel_DeactiveStatus" val="255,0,0"/>
+
+    <Frame type="ProgressBar" name="GasProgressTemplate">
+        <MaxValue val="100"/>
+        <Value val="30"/>
+        <Vertical val="True"/>
+        <FillInset val="0"/>
+
+        <Frame type="Frame" name="FillImageContainer">
+            <Anchor relative="$parent"/>
+            <Frame type="Image" name="BG">
+                <Anchor relative="$parent"/>
+                <Texture val="Assets\Textures\ui_messagelog_frame_sub01.dds"/>
+                <TextureType val="Border"/>
+            </Frame>
+            <Frame type="Image" name="FillImage">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="15"/>
+                <Anchor side="Right" relative="$parent" pos="Max" offset="-15"/>
+                <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+                <Texture val="Assets\Textures\ui_mission_leaderboard_progressbar_fill.dds"/>
+                <TextureType val="Border"/>
+
+                <ColorAdjustMode val="Colorize"/>
+            </Frame>
+        </Frame>
+
+        <StateGroup name="FillState">
+            <DefaultState val="100"/>
+        
+            <State name="15">
+                <When type="Property" frame="$this" Value="15" operator="LessThanOrEqual"/>
+                <Action type="SetProperty" frame="$this/FillImageContainer/FillImage" AdjustmentColor="188,31,31"/>
+            </State>
+        
+            <State name="35">
+                <When type="Property" frame="$this" Value="35" operator="LessThanOrEqual"/>
+                <Action type="SetProperty" frame="$this/FillImageContainer/FillImage" AdjustmentColor="188,128,31"/>
+            </State>
+        
+            <State name="75">
+                <When type="Property" frame="$this" Value="75" operator="LessThanOrEqual"/>
+                <Action type="SetProperty" frame="$this/FillImageContainer/FillImage" AdjustmentColor="234,224,40"/>
+            </State>
+        
+            <State name="100">
+                <When type="Property" frame="$this" Value="100" operator="LessThanOrEqual"/>
+                <Action type="SetProperty" frame="$this/FillImageContainer/FillImage" AdjustmentColor="80,195,38"/>
+            </State>
+        </StateGroup>
+    </Frame>
+
+    <Frame type="Frame" name="GameUI/UIContainer/FullscreenUpperContainer" file="GameUI">
+        <Frame type="Frame" name="Nelona_ClearlyPanel">
+            <Anchor side="Top" relative="$parent" pos="Mid" offset="0"/>
+            <Anchor side="Left" relative="$parent" pos="Mid" offset="0"/>
+            <Anchor side="Right" relative="$parent" pos="Mid" offset="0"/>
+            <Anchor side="Bottom" relative="$parent" pos="Mid" offset="0"/>
+
+            <Width val="235"/>
+            <Height val="450"/>
+            <Visible val="False"/>
+
+            <Frame type="Frame" name="Container">
+                <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Right" relative="$parent" pos="Max" offset="0"/>
+                <Height val="335"/>
+
+                <Frame type="ProgressBar" name="ProgressBar1" template="Nelona01_Panels/GasProgressTemplate">
+                    <Anchor side="Top" relative="$parent" pos="Min" offset="20"/>
+                    <Anchor side="Left" relative="$parent" pos="Min" offset="15"/>
+                    <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+                    <Anchor side="Right" relative="$parent" pos="Mid" offset="0"/>
+                </Frame>
+                <Frame type="ProgressBar" name="ProgressBar2" template="Nelona01_Panels/GasProgressTemplate">
+                    <Anchor side="Top" relative="$parent" pos="Min" offset="20"/>
+                    <Anchor side="Left" relative="$parent" pos="Mid" offset="0"/>
+                    <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+                    <Anchor side="Right" relative="$parent" pos="Max" offset="-15"/>
+
+                    <Value val="65"/>
+                </Frame>
+
+            </Frame>
+
+            <Frame type="Frame" name="Footer">
+                <Anchor side="Top" relative="$parent/Container" pos="Max" offset="0"/>
+                <Anchor side="Left" relative="$parent" pos="Min" offset="0"/>
+                <Anchor side="Right" relative="$parent" pos="Max" offset="0"/>
+                <Anchor side="Bottom" relative="$parent" pos="Max" offset="0"/>
+
+                <Frame type="Image" name="WarningIcon">
+                    <Anchor side="Top" relative="$parent" pos="Min" offset="0"/>
+                    <Anchor side="Left" relative="$parent" pos="Min" offset="10"/>
+                    <Texture val="Assets\Textures\ui_glues_icons_warning_small.dds"/>
+                    <ColorAdjustMode val="Colorize"/>
+                    <AdjustmentColor val="#GasPanel_DeactiveStatus"/>
+
+                    <StateGroup name="StateGroup">
+                        <DefaultState val="Default"/>
+                    
+                        <State name="Processing">
+                            <Action type="SetProperty" frame="$this" AdjustmentColor="#GasPanel_ActivatingStatus" />
+                        </State>
+                    
+                        <State name="ErrorLock">
+                            <Action type="SetProperty" frame="$this" AdjustmentColor="#GasPanel_DeactiveStatus" />
+                        </State>
+                    
+                        <State name="Default"/>
+                    </StateGroup>
+                </Frame>
+
+                <Frame type="Label" name="WarningLabel">
+                    <Anchor side="Top" relative="$parent/WarningIcon" pos="Mid" offset="0"/>
+                    <Anchor side="Bottom" relative="$parent/WarningIcon" pos="Mid" offset="0"/>
+                    <Anchor side="Left" relative="$parent/WarningIcon" pos="Max" offset="0"/>
+                    <Text val="ожидание ввода"/>
+                    <Style val="WarningHighlight"/>
+                    <ColorAdjustMode val="Colorize"/>
+                    <AdjustmentColor val="#GasPanel_DeactiveStatus"/>
+
+                    <StateGroup name="StateGroup">
+                        <DefaultState val="Default"/>
+                    
+                        <State name="Processing">
+                            <Action type="SetProperty" frame="$this" AdjustmentColor="#GasPanel_ActivatingStatus" />
+                            <Action type="SetProperty" frame="$this" Text="Выполнение..." />
+                        </State>
+                    
+                        <State name="ErrorLock">
+                            <Action type="SetProperty" frame="$this" AdjustmentColor="#GasPanel_DeactiveStatus" />
+                            <Action type="SetProperty" frame="$this" Text="Ошибка герметизации!" />
+                        </State>
+                    
+                        <State name="Default"/>
+                    </StateGroup>
+                </Frame>
+
+                <Frame type="Button" name="Button" template="LotV_GenericTemplates/LotV_OrangeButtonTemplate">
+                    <Anchor side="Bottom" relative="$parent" pos="Max" offset="-15"/>
+                    <Anchor side="Left" relative="$parent" pos="Mid" offset="0"/>
+                    <Anchor side="Right" relative="$parent" pos="Mid" offset="0"/>
+                    <Text val="Обработать"/>
+                    <Width val="200"/>
+
+                    <StateGroup name="StateGroup">
+                        <DefaultState val="Default"/>
+                    
+                        <State name="Processing">
+                            <Action type="SetProperty" frame="$this" Enabled="False" />
+                            <Action type="SetProperty" frame="$this" Text="Обработка..." />
+                        </State>
+
+                        <State name="Opening">
+                            <Action type="SetProperty" frame="$this" Enabled="False" />
+                            <Action type="SetProperty" frame="$this" Text="Открытие..." />
+                        </State>
+
+                        <State name="Open">
+                            <Action type="SetProperty" frame="$this" Enabled="True" />
+                            <Action type="SetProperty" frame="$this" Text="Открыть" />
+                        </State>
+                    
+                        <State name="Default"/>
+                    </StateGroup>
+                </Frame>
+
+            </Frame>
+
+            <Frame type="Image" name="BG">
+                <Anchor relative="$parent"/>
+                <Texture val="@UI/Missions/Nelona01_GasPanel"/>
+                <TextureType val="Border"/>
+            </Frame>
+
+            <StateGroup name="ActiveState">
+                <DefaultState val="Deactive"/>
+
+                <State name="Activating">
+                    <When type="AnimationState" frame="$this" Active="Activating" operator="Equal"/>
+                    <Action type="SetState" frame="$this/Footer/WarningIcon" group="StateGroup" state="Processing" />
+                    <Action type="SetState" frame="$this/Footer/WarningLabel" group="StateGroup" state="Processing" />
+                    <Action type="SetState" frame="$this/Footer/Button" group="StateGroup" state="Processing"/>
+                </State>
+            
+                <State name="Active">
+                    <When type="AnimationState" frame="$this" Active="Activated" operator="Equal"/>
+                    <Action type="SetState" frame="$this/Footer/WarningIcon" group="StateGroup" state="Default" />
+                    <Action type="SetState" frame="$this/Footer/WarningLabel" group="StateGroup" state="Default" />
+                    <Action type="SetState" frame="$this/Footer/Button" group="StateGroup" state="Open"/>
+                </State>
+
+                <State name="Opened">
+                    <When type="AnimationState" frame="$this" Active="Opening" operator="Equal"/>
+                    <Action type="SetState" frame="$this/Footer/WarningIcon" group="StateGroup" state="Processing" />
+                    <Action type="SetState" frame="$this/Footer/WarningLabel" group="StateGroup" state="Processing" />
+                    <Action type="SetState" frame="$this/Footer/Button" group="StateGroup" state="Opening"/>
+                </State>
+            
+                <State name="Open">
+                    <When type="AnimationState" frame="$this" Active="Open" operator="Equal"/>
+                    <Action type="SetState" frame="$this/Footer/WarningIcon" group="StateGroup" state="Default" />
+                    <Action type="SetState" frame="$this/Footer/WarningLabel" group="StateGroup" state="Default" />
+                    <Action type="SetState" frame="$this/Footer/Button" group="StateGroup" state="Open"/>
+                </State>
+
+                <State name="ErrorLock">
+                    <When type="AnimationState" frame="$this" Active="ErrorLock" operator="Equal"/>
+                    <Action type="SetState" frame="$this/Footer/WarningIcon" group="StateGroup" state="ErrorLock" />
+                    <Action type="SetState" frame="$this/Footer/WarningLabel" group="StateGroup" state="ErrorLock" />
+                    <Action type="SetState" frame="$this/Footer/Button" group="StateGroup" state="Open"/>
+                    <Action type="PlaySound" frame="$this" sound="@UI_GAS_PANEL_ERROR"/>
+                </State>
+            
+                <State name="Deactive"/>
+            </StateGroup>
+
+        </Frame>
+    </Frame>
+</Desc>

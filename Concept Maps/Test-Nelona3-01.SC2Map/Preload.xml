@@ -24,12 +24,13 @@
 <Actor id="JarbanMinor_CableLight"/>
 <Actor id="Korhal_FuelTank" Variations="1"/>
 <Actor id="SnowBase_Fog_Mountain_Upper"/>
+<Actor id="SnowBlizzard"/>
 <Actor id="SnowRefinery_FrozenWaterfalls" Variations="1,8,9,11"/>
 <Actor id="SnowRefinery_FrozenWaterfallsCliff" Variations="1"/>
 <Actor id="SnowRefinery_Mountain"/>
 <Actor id="SnowRefinery_RockCliffs_Large" Variations="0,1"/>
 <Actor id="SnowRefinery_RockRamps" Variations="1"/>
-<Actor id="SnowRefinery_SnowDrift" Variations="2,3"/>
+<Actor id="SnowRefinery_SnowDrift" Variations="0,1,2,3,4"/>
 <Actor id="SnowRefinery_SnowDrift_Large" Variations="1"/>
 <Actor id="SnowRefinery_SnowTracks" Variations="1,2,3,4"/>
 <Actor id="SnowRefinery_Terran_Antenna" Variations="1"/>
@@ -41,12 +42,20 @@
 <Actor id="StarshipIceWorldIceSamples" Variations="1,2"/>
 <Actor id="StarshipIceWorldMinerals" Variations="0"/>
 <Actor id="Tarsonis_Building_Decor" Variations="4"/>
+<Actor id="TerrainObjectCollapsingIceLargeDoodad"/>
 <Actor id="XelNaga_GiantCrystal" Variations="0,1,2,3"/>
+<Actor id="AlarmLight" Variations="0,1"/>
 <Actor id="MonlythCrystals" Variations="0,3"/>
+<Actor id="SpacePlatformSteamVent" Variations="0,1"/>
 <Actor id="TRaynor01RadarDish"/>
 <Actor id="TruckDump"/>
+<Sound id="UI_PushButtonSelect"/>
 <Terrain id="Nelona3"/>
+<TerrainObject id="TerrainObjectCollapsingIceLarge2"/>
+<TerrainObject id="TerrainObjectCollapsingIceMedium2"/>
 <Unit id="TerrazineCanister"/>
 <Unit id="HybridSecurityWallLeft"/>
+<Unit id="MoebiusLabDoorsThinRight"/>
+<Unit id="MoebiusLabDoorsWideLeft"/>
 <Unit id="Vassel"/>
 </Preload>

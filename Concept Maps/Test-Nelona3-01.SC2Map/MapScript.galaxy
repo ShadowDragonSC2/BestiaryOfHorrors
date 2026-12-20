@@ -6,6 +6,7 @@
 // 
 //==================================================================================================
 include "TriggerLibs/NativeLib"
+include "TriggerLibs/LibertyLib"
 include "TriggerLibs/VoidCampaignMissionLib"
 include "Lib1C156DFE"
 
@@ -14,15 +15,67 @@ include "Lib1C156DFE"
 //--------------------------------------------------------------------------------------------------
 void InitLibs () {
     libNtve_InitLib();
+    libLbty_InitLib();
     libVCMI_InitLib();
     lib1C156DFE_InitLib();
 }
 
 //--------------------------------------------------------------------------------------------------
+// Global Variables
+//--------------------------------------------------------------------------------------------------
+int gv_gAS_PANEL;
+int[2] gv_gAS_PANEL_BARS;
+int gv_gAS_PANEL_BUTTON;
+int gv_gAS_PANEL_WARNING_ICON;
+int gv_gAS_PANEL_WARNING_LABEL;
+
+void InitGlobals () {
+    int init_i;
+
+    gv_gAS_PANEL = c_invalidDialogControlId;
+    for (init_i = 0; init_i <= 1; init_i += 1) {
+        gv_gAS_PANEL_BARS[init_i] = c_invalidDialogControlId;
+    }
+    gv_gAS_PANEL_BUTTON = c_invalidDialogControlId;
+    gv_gAS_PANEL_WARNING_ICON = c_invalidDialogControlId;
+    gv_gAS_PANEL_WARNING_LABEL = c_invalidDialogControlId;
+}
+
+//--------------------------------------------------------------------------------------------------
 // Trigger Variables
 //--------------------------------------------------------------------------------------------------
+trigger gt_SetUnitState;
 trigger gt_MeleeInitialization;
 trigger gt_DropCanister;
+trigger gt_InitMap;
+trigger gt_InitHooksUI;
+trigger gt_GasPanelButtonPress;
+trigger gt_GasPanelButtonPressOpenDoor;
+trigger gt_GasPanelShow;
+trigger gt_AutoReveal;
+trigger gt_DestroyedIceFloor;
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Set Unit State
+//--------------------------------------------------------------------------------------------------
+bool gt_SetUnitState_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    UnitSetState(UnitFromId(1140775963), c_unitStateSelectable, true);
+    UnitSetState(UnitFromId(662649103), c_unitStateSelectable, true);
+    PlayerSetAlliance(0, c_allianceIdControl, 1, true);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_SetUnitState_Init () {
+    gt_SetUnitState = TriggerCreate("gt_SetUnitState_Func");
+    TriggerAddEventMapInit(gt_SetUnitState);
+}
 
 //--------------------------------------------------------------------------------------------------
 // Trigger: Melee Initialization
@@ -68,11 +121,251 @@ void gt_DropCanister_Init () {
 }
 
 //--------------------------------------------------------------------------------------------------
+// Trigger: Init Map
+//--------------------------------------------------------------------------------------------------
+bool gt_InitMap_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerExecute(gt_InitHooksUI, true, false);
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryVoice, "ReverbCave");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategorySpell, "ReverbCave");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryCombat, "ReverbCave");
+    SoundChannelDSPInsert(PlayerGroupAll(), c_soundCategoryDeath, "ReverbCave");
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_InitMap_Init () {
+    gt_InitMap = TriggerCreate("gt_InitMap_Func");
+    TriggerAddEventMapInit(gt_InitMap);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Init - Hooks UI
+//--------------------------------------------------------------------------------------------------
+bool gt_InitHooksUI_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    DialogControlHookupStandard(c_triggerControlTypePanel, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel");
+    gv_gAS_PANEL = DialogControlLastCreated();
+    DialogControlHookupStandard(c_triggerControlTypeProgressBar, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel/Container/ProgressBar1");
+    gv_gAS_PANEL_BARS[0] = DialogControlLastCreated();
+    DialogControlHookupStandard(c_triggerControlTypeProgressBar, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel/Container/ProgressBar2");
+    gv_gAS_PANEL_BARS[1] = DialogControlLastCreated();
+    DialogControlHookupStandard(c_triggerControlTypeButton, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel/Footer/Button");
+    libNtve_gf_SetDialogItemCurrentValue(gv_gAS_PANEL_BARS[0], 35.0, PlayerGroupAll());
+    libNtve_gf_SetDialogItemCurrentValue(gv_gAS_PANEL_BARS[1], 62.0, PlayerGroupAll());
+
+    gv_gAS_PANEL_BUTTON = DialogControlLastCreated();
+    DialogControlHookupStandard(c_triggerControlTypeLabel, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel/Footer/WarningLabel");
+    gv_gAS_PANEL_WARNING_LABEL = DialogControlLastCreated();
+    DialogControlHookupStandard(c_triggerControlTypeImage, "UIContainer/FullscreenUpperContainer/Nelona_ClearlyPanel/Footer/WarningIcon");
+    gv_gAS_PANEL_WARNING_ICON = DialogControlLastCreated();
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_InitHooksUI_Init () {
+    gt_InitHooksUI = TriggerCreate("gt_InitHooksUI_Func");
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Gas Panel - Button Press
+//--------------------------------------------------------------------------------------------------
+bool gt_GasPanelButtonPress_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    fixed lv_delay;
+
+    // Automatic Variable Declarations
+    const int autoBA2F8B57_ae = 100;
+    int autoBA2F8B57_var;
+    const int auto80E9A989_ae = 100;
+    int auto80E9A989_var;
+
+    // Variable Initialization
+    lv_delay = 0.03;
+
+    // Conditions
+    if (testConds) {
+        if (!((EventDialogControl() == gv_gAS_PANEL_BUTTON))) {
+            return false;
+        }
+
+        if (!((libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[0], EventPlayer()) < 100.0))) {
+            return false;
+        }
+
+        if (!((libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[1], EventPlayer()) < 100.0))) {
+            return false;
+        }
+    }
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((UnitCount("HybridSecurityWallLeft", c_playerAny, RegionFromId(4), UnitFilter(0, 0, (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0) == 0)) {
+        DialogControlSetAnimationState(gv_gAS_PANEL, PlayerGroupAll(), "Active", "ErrorLock");
+        return true;
+    }
+
+    DialogControlSetAnimationState(gv_gAS_PANEL, PlayerGroupAll(), "Active", "Activating");
+    autoBA2F8B57_var = FixedToInt(libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[0], 1));
+    for ( ; autoBA2F8B57_var <= autoBA2F8B57_ae; autoBA2F8B57_var += 1 ) {
+        libNtve_gf_SetDialogItemCurrentValue(gv_gAS_PANEL_BARS[0], autoBA2F8B57_var, PlayerGroupAll());
+        Wait(lv_delay, c_timeGame);
+    }
+    SoundPlayForPlayer(SoundLink("UI_PushButtonSelect", -1), c_maxPlayers, PlayerGroupAll(), 100.0, 0.0);
+    auto80E9A989_var = FixedToInt(libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[1], 1));
+    for ( ; auto80E9A989_var <= auto80E9A989_ae; auto80E9A989_var += 1 ) {
+        libNtve_gf_SetDialogItemCurrentValue(gv_gAS_PANEL_BARS[1], auto80E9A989_var, PlayerGroupAll());
+        Wait(lv_delay, c_timeGame);
+    }
+    SoundPlayForPlayer(SoundLink("UI_PushButtonSelect", -1), c_maxPlayers, PlayerGroupAll(), 100.0, 0.0);
+    DialogControlSetAnimationState(gv_gAS_PANEL, PlayerGroupAll(), "Active", "Activated");
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_GasPanelButtonPress_Init () {
+    gt_GasPanelButtonPress = TriggerCreate("gt_GasPanelButtonPress_Func");
+    TriggerAddEventDialogControl(gt_GasPanelButtonPress, c_playerAny, c_invalidDialogControlId, c_triggerControlEventTypeClick);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Gas Panel - Button Press (Open Door)
+//--------------------------------------------------------------------------------------------------
+bool gt_GasPanelButtonPressOpenDoor_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    fixed lv_delay;
+
+    // Automatic Variable Declarations
+    // Variable Initialization
+    lv_delay = 0.03;
+
+    // Conditions
+    if (testConds) {
+        if (!((EventDialogControl() == gv_gAS_PANEL_BUTTON))) {
+            return false;
+        }
+
+        if (!((libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[0], EventPlayer()) == 100.0))) {
+            return false;
+        }
+
+        if (!((libNtve_gf_DialogItemValue(gv_gAS_PANEL_BARS[1], EventPlayer()) == 100.0))) {
+            return false;
+        }
+    }
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    DialogControlSetAnimationState(gv_gAS_PANEL, PlayerGroupAll(), "Active", "Opening");
+    UnitIssueOrder(UnitFromId(662649103), Order(AbilityCommand("MoebiusLabDoorsThinLeftLowered", 0)), c_orderQueueReplace);
+    Wait(4.0, c_timeGame);
+    DialogControlSetAnimationState(gv_gAS_PANEL, PlayerGroupAll(), "Active", "Open");
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_GasPanelButtonPressOpenDoor_Init () {
+    gt_GasPanelButtonPressOpenDoor = TriggerCreate("gt_GasPanelButtonPressOpenDoor_Func");
+    TriggerAddEventDialogControl(gt_GasPanelButtonPressOpenDoor, c_playerAny, c_invalidDialogControlId, c_triggerControlEventTypeClick);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Gas Panel - Show
+//--------------------------------------------------------------------------------------------------
+bool gt_GasPanelShow_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((UnitCount(null, EventPlayer(), EventUnitRegion(), UnitFilter(0, 0, (1 << c_targetFilterMissile), (1 << (c_targetFilterDead - 32)) | (1 << (c_targetFilterHidden - 32))), 0) > 0)) {
+        DialogControlSetVisible(gv_gAS_PANEL, PlayerGroupSingle(EventPlayer()), true);
+    }
+    else {
+        DialogControlSetVisible(gv_gAS_PANEL, PlayerGroupSingle(EventPlayer()), false);
+    }
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_GasPanelShow_Init () {
+    gt_GasPanelShow = TriggerCreate("gt_GasPanelShow_Func");
+    TriggerAddEventUnitRegion(gt_GasPanelShow, null, RegionFromId(3), true);
+    TriggerAddEventUnitRegion(gt_GasPanelShow, null, RegionFromId(3), false);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Auto-Reveal
+//--------------------------------------------------------------------------------------------------
+bool gt_AutoReveal_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    libLbty_gf_AutoRevealRegion(RegionFromId(2), RegionFromId(2), 1);
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_AutoReveal_Init () {
+    gt_AutoReveal = TriggerCreate("gt_AutoReveal_Func");
+    TriggerAddEventMapInit(gt_AutoReveal);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: Destroyed Ice Floor
+//--------------------------------------------------------------------------------------------------
+bool gt_DestroyedIceFloor_Func (bool testConds, bool runActions) {
+    // Automatic Variable Declarations
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    TriggerEnable(TriggerGetCurrent(), false);
+    ActorSend(ActorFromDoodad(DoodadFromId(182391612)), "Signal DoodadDeath");
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void gt_DestroyedIceFloor_Init () {
+    gt_DestroyedIceFloor = TriggerCreate("gt_DestroyedIceFloor_Func");
+    TriggerAddEventUnitRegion(gt_DestroyedIceFloor, null, RegionFromId(5), true);
+}
+
+//--------------------------------------------------------------------------------------------------
 // Trigger Initialization
 //--------------------------------------------------------------------------------------------------
 void InitTriggers () {
+    gt_SetUnitState_Init();
     gt_MeleeInitialization_Init();
     gt_DropCanister_Init();
+    gt_InitMap_Init();
+    gt_InitHooksUI_Init();
+    gt_GasPanelButtonPress_Init();
+    gt_GasPanelButtonPressOpenDoor_Init();
+    gt_GasPanelShow_Init();
+    gt_AutoReveal_Init();
+    gt_DestroyedIceFloor_Init();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -80,5 +373,6 @@ void InitTriggers () {
 //--------------------------------------------------------------------------------------------------
 void InitMap () {
     InitLibs();
+    InitGlobals();
     InitTriggers();
 }

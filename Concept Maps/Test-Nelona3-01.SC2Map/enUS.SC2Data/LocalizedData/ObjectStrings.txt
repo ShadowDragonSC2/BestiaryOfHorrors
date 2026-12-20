@@ -1,1 +1,2 @@
 ﻿Light/Name/EditorTestLight=default
+Sound/Name/UI_GAS_PANEL_ERROR=UI_GAS_PANEL_ERROR

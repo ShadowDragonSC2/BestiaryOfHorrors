@@ -22,13 +22,13 @@
             </LightRegions>
             <LightRegions index="1">
                 <UseDefault value="0"/>
-                <AmbientColor value="0.643137,0.850980,0.835294"/>
+                <AmbientColor value="0.639216,0.847059,0.831373"/>
                 <AmbientEnvironmentMultiplier value="0.000000"/>
                 <SpecularColor value="0.003922,0.003922,0.003922"/>
                 <SpecularMultiplier value="0.000000"/>
-                <FogColor value="0.003922,0.003922,0.003922"/>
-                <DiffuseColor index="Key" value="0.282353,0.325490,0.411765"/>
-                <DiffuseColor index="Fill" value="0.431373,0.490196,0.509804"/>
+                <FogColor value="0.000000,0.176471,0.000000"/>
+                <DiffuseColor index="Key" value="0.282353,0.321569,0.411765"/>
+                <DiffuseColor index="Fill" value="0.431373,0.486275,0.509804"/>
                 <DiffuseColor index="Back" value="0.003922,0.003922,0.003922"/>
                 <DiffuseMultiplier index="Key" value="0.501000"/>
                 <DiffuseMultiplier index="Fill" value="0.000000"/>
@@ -36,17 +36,31 @@
             </LightRegions>
             <LightRegions index="2">
                 <UseDefault value="0"/>
-                <AmbientColor value="0.372549,0.141176,0.086275"/>
+                <AmbientColor value="0.364706,0.137255,0.086275"/>
                 <AmbientEnvironmentMultiplier value="0.000000"/>
-                <SpecularColor value="0.654902,0.003922,0.003922"/>
-                <SpecularMultiplier value="0.229000"/>
-                <FogColor value="0.635294,0.003922,0.003922"/>
-                <DiffuseColor index="Key" value="0.498039,0.000000,0.000000"/>
-                <DiffuseColor index="Fill" value="0.690196,0.207843,0.152941"/>
-                <DiffuseColor index="Back" value="0.309804,0.168627,0.117647"/>
-                <DiffuseMultiplier index="Key" value="0.153000"/>
-                <DiffuseMultiplier index="Fill" value="2.427000"/>
-                <DiffuseMultiplier index="Back" value="1.841000"/>
+                <SpecularColor value="0.086275,0.003922,0.003922"/>
+                <SpecularMultiplier value="0.269000"/>
+                <FogColor value="0.372549,0.266667,0.247059"/>
+                <DiffuseColor index="Key" value="0.180392,0.000000,0.000000"/>
+                <DiffuseColor index="Fill" value="0.337255,0.203922,0.149020"/>
+                <DiffuseColor index="Back" value="0.309804,0.164706,0.113725"/>
+                <DiffuseMultiplier index="Key" value="0.000000"/>
+                <DiffuseMultiplier index="Fill" value="0.575000"/>
+                <DiffuseMultiplier index="Back" value="1.096000"/>
+            </LightRegions>
+            <LightRegions index="3">
+                <UseDefault value="0"/>
+                <AmbientColor value="0.003922,0.003922,0.003922"/>
+                <AmbientEnvironmentMultiplier value="0.000000"/>
+                <SpecularColor value="0.003922,0.003922,0.003922"/>
+                <SpecularMultiplier value="0.000000"/>
+                <FogColor value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Key" value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Fill" value="0.003922,0.003922,0.003922"/>
+                <DiffuseColor index="Back" value="0.003922,0.003922,0.003922"/>
+                <DiffuseMultiplier index="Key" value="0.000000"/>
+                <DiffuseMultiplier index="Fill" value="0.000000"/>
+                <DiffuseMultiplier index="Back" value="0.000000"/>
             </LightRegions>
         </ToDInfoArray>
     </CLight>
